@@ -1,0 +1,22 @@
+Classification Report
+==================================================
+              precision    recall  f1-score   support
+
+        Easy     0.8065    1.0000    0.8929        75
+      Medium     0.8621    0.6250    0.7246        80
+        Hard     0.5714    0.6667    0.6154        24
+
+    accuracy                         0.7877       179
+   macro avg     0.7466    0.7639    0.7443       179
+weighted avg     0.7998    0.7877    0.7805       179
+
+
+Dataset Information:
+Effective dataset size: 896
+Training examples: 717
+Validation examples: 179
+Vocabulary size: 230
+Max sequence length: 10
+Learning rate: 0.002000
+Validation classes: [0 1 2]
+Prediction classes: [0 1 2]

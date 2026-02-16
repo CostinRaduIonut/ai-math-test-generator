@@ -1,0 +1,2421 @@
+problem_id,informal,difficulty,type,grade_level,topic
+easy_0708,Calculate 68 - 13,Easy,Elementary,K-8,General
+medium_0118,Solve for x: 2x + 5 = 17,Medium,High School,9-12,General
+easy_0307,Find 4 × 7,Easy,Elementary,K-8,General
+medium_0254,What is √25?,Medium,High School,9-12,General
+easy_0748,Find 2 × 11,Medium,High School,9-12,General
+easy_0333,Calculate 37 - 46,Easy,Elementary,K-8,General
+easy_0753,Calculate 48 - 29,Medium,High School,9-12,General
+easy_0510,Calculate 76 - 25,Easy,Elementary,K-8,General
+easy_0138,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+easy_0373,Find 10 × 4,Easy,Elementary,K-8,General
+ambiguous_0003,Find 15% of 200,Easy,Elementary,K-8,Percentages
+hard_0664,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+easy_0769,Find 10 × 2,Medium,High School,9-12,General
+medium_0445,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0061,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+easy_0237,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+easy_0118,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+hard_0390,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0519,Solve: 7x + 7 = 37,Medium,High School,9-12,Algebra
+medium_0467,What is x if 7(x + 14) = 43?,Medium,High School,9-12,Arithmetic
+easy_0185,What is 7² - 3²?,Easy,Elementary,K-8,General
+medium_0679,Find x: 8x - 11 = 46,Medium,High School,9-12,General
+easy_0693,Calculate 83 - 17,Easy,Elementary,K-8,General
+hard_0514,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+easy_0037,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+easy_0096,What is 2³?,Easy,Elementary,K-8,General
+hard_0030,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+easy_0429,Calculate 40 - 22,Easy,Elementary,K-8,General
+medium_0391,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0227,What is 8²?,Medium,High School,9-12,General
+hard_0553,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+medium_0547,Find x: 6x - 2 = 47,Medium,High School,9-12,General
+hard_0145,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0383,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+hard_0543,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0244,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0004,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+hard_0111,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0219,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0728,Find the second derivative of tan(x/2),Medium,High School,9-12,Calculus
+hard_0354,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0012,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+easy_0495,Calculate 20 - 16,Easy,Elementary,K-8,General
+hard_0644,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+hard_0102,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0125,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+hard_0103,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+hard_0350,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+medium_0587,What is x if 7(x + 18) = 11?,Medium,High School,9-12,Arithmetic
+hard_0303,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0673,Find 9 × 4,Easy,Elementary,K-8,General
+medium_0282,What is 8²?,Medium,High School,9-12,General
+medium_0321,Solve: 3x = 21,Medium,High School,9-12,Algebra
+medium_0027,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+medium_0313,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0098,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+medium_0694,Find x: 5x - 12 = 15,Medium,High School,9-12,General
+medium_0192,What is 8²?,Medium,High School,9-12,General
+medium_0133,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+easy_0585,Calculate 23 - 27,Easy,Elementary,K-8,General
+hard_0005,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0336,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0606,Solve: 7x + 17 = 23,Medium,High School,9-12,Algebra
+hard_0331,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0379,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0277,What is ∫x dx?,Hard,College,College+,General
+hard_0072,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+easy_0021,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0565,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0775,Find x: 8x - 2 = 38,Hard,College,College+,General
+easy_0403,Find 11 × 8,Easy,Elementary,K-8,General
+medium_0429,What is the integral of 2x?,Medium,High School,9-12,General
+easy_0318,Calculate 41 - 15,Easy,Elementary,K-8,General
+medium_0739,Find x: 5x - 19 = 50,Hard,College,College+,General
+medium_0665,What is x if 3(x + 5) = 34?,Medium,High School,9-12,Arithmetic
+medium_0729,Solve: 3x + 3 = 21,Hard,College,College+,Algebra
+hard_0746,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+medium_0620,What is x if 6(x + 3) = 13?,Medium,High School,9-12,Arithmetic
+hard_0025,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0526,Find x: 4x - 15 = 35,Medium,High School,9-12,General
+hard_0777,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,Calculus
+easy_0240,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+easy_0449,What is 61 + 53?,Easy,Elementary,K-8,Arithmetic
+medium_0781,Find x: 4x - 20 = 40,Hard,College,College+,General
+easy_0317,What is 41 + 30?,Easy,Elementary,K-8,Arithmetic
+easy_0071,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0179,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0446,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0749,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+medium_0263,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0177,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0454,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0705,Calculate 16 - 40,Easy,Elementary,K-8,General
+medium_0079,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+medium_0155,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0723,Solve: 2x + 5 = 26,Hard,College,College+,Algebra
+medium_0762,Solve: 2x + 12 = 28,Hard,College,College+,Algebra
+medium_0607,Find x: 7x - 17 = 23,Medium,High School,9-12,General
+easy_0766,Find 4 × 9,Medium,High School,9-12,General
+medium_0361,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0022,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0313,Find 12 × 3,Easy,Elementary,K-8,General
+easy_0101,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+easy_0569,What is 24 + 19?,Easy,Elementary,K-8,Arithmetic
+hard_0636,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0660,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0510,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0222,What is √16?,Easy,Elementary,K-8,General
+easy_0257,What is 96 + 79?,Easy,Elementary,K-8,Arithmetic
+medium_0403,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0220,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0029,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0476,What is 68 + 46?,Easy,Elementary,K-8,Arithmetic
+easy_0327,Calculate 14 - 25,Easy,Elementary,K-8,General
+medium_0110,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0357,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0799,Find x: 6x - 17 = 49,Hard,College,College+,General
+medium_0618,Solve: 6x + 3 = 13,Medium,High School,9-12,Algebra
+hard_0395,Find the second derivative of ln(x²),Hard,College,College+,General
+hard_0134,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+hard_0188,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0608,Find the second derivative of x²·e^x,Hard,College,College+,General
+easy_0632,What is 15 + 65?,Easy,Elementary,K-8,Arithmetic
+medium_0488,What is x if 5(x + 13) = 37?,Medium,High School,9-12,Arithmetic
+hard_0396,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+medium_0395,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0413,What is 41 + 38?,Easy,Elementary,K-8,Arithmetic
+easy_0776,What is 27 + 69?,Medium,High School,9-12,General
+hard_0064,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,General
+easy_0100,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0363,Calculate 97 - 12,Easy,Elementary,K-8,General
+hard_0634,Calculate ∫sin(x²) dx,Hard,College,College+,General
+medium_0350,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0609,Calculate 61 - 26,Easy,Elementary,K-8,General
+easy_0334,Find 9 × 8,Easy,Elementary,K-8,General
+hard_0130,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0716,What is 80 + 67?,Easy,Elementary,K-8,Arithmetic
+medium_0026,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+hard_0503,Find the second derivative of sin(x²),Hard,College,College+,General
+easy_0031,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+medium_0217,What is 8²?,Medium,High School,9-12,General
+hard_0747,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+hard_0325,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0532,Find x: 5x - 11 = 26,Medium,High School,9-12,General
+medium_0576,Solve: 2x + 9 = 46,Medium,High School,9-12,Algebra
+medium_0195,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0440,What is 94 + 65?,Easy,Elementary,K-8,General
+hard_0771,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+easy_0646,Find 10 × 6,Easy,Elementary,K-8,General
+medium_0565,Find x: 6x - 7 = 19,Medium,High School,9-12,General
+hard_0737,Find the second derivative of tan(x/2),Medium,High School,9-12,Calculus
+medium_0125,What is the derivative of x²?,Medium,High School,9-12,Calculus
+easy_0639,Calculate 56 - 32,Easy,Elementary,K-8,General
+easy_0006,What is 2³?,Easy,Elementary,K-8,General
+medium_0078,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+medium_0163,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+easy_0046,What is 2³?,Easy,Elementary,K-8,General
+easy_0724,Find 9 × 12,Medium,High School,9-12,General
+medium_0564,Solve: 6x + 7 = 19,Medium,High School,9-12,Algebra
+hard_0320,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0333,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0355,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0041,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+easy_0041,What is 15 + 27?,Easy,Elementary,K-8,General
+medium_0201,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0436,Calculate ∫e^(2x) dx,Hard,College,College+,General
+easy_0530,What is 18 + 41?,Easy,Elementary,K-8,Arithmetic
+medium_0375,Prove that √2 is irrational,Medium,High School,9-12,Proof
+hard_0474,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,General
+medium_0539,What is x if 2(x + 3) = 15?,Medium,High School,9-12,Arithmetic
+medium_0039,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+medium_0098,What is the derivative of x²?,Medium,High School,9-12,Calculus
+easy_0678,Calculate 94 - 45,Easy,Elementary,K-8,General
+medium_0404,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0613,Find x: 4x - 6 = 33,Medium,High School,9-12,General
+medium_0653,What is x if 3(x + 10) = 23?,Medium,High School,9-12,Arithmetic
+hard_0722,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+hard_0423,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+easy_0341,What is 43 + 84?,Easy,Elementary,K-8,Arithmetic
+hard_0794,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+hard_0053,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+medium_0136,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+medium_0143,What is the derivative of x²?,Medium,High School,9-12,Calculus
+hard_0493,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0238,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0406,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+medium_0652,Find x: 3x - 10 = 23,Medium,High School,9-12,General
+easy_0651,Calculate 99 - 23,Easy,Elementary,K-8,General
+medium_0693,Solve: 5x + 12 = 15,Medium,High School,9-12,Algebra
+easy_0465,Calculate 79 - 5,Easy,Elementary,K-8,General
+easy_0541,Find 6 × 12,Easy,Elementary,K-8,General
+hard_0212,What is ∫x dx?,Hard,College,College+,General
+easy_0082,Calculate 8 × 9,Easy,Elementary,K-8,General
+medium_0616,Find x: 4x - 11 = 46,Medium,High School,9-12,General
+hard_0034,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+ambiguous_0001,Solve: x + 7 = 15,Easy,Elementary,K-8,Algebra
+hard_0609,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0544,Find x: 7x - 12 = 18,Medium,High School,9-12,General
+easy_0192,What is √16?,Easy,Elementary,K-8,General
+hard_0671,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+medium_0298,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0038,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+easy_0419,What is 85 + 38?,Easy,Elementary,K-8,Arithmetic
+medium_0436,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0242,What is √16?,Easy,Elementary,K-8,General
+easy_0384,Calculate 77 - 5,Easy,Elementary,K-8,General
+medium_0447,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0740,What is x if 5(x + 19) = 50?,Hard,College,College+,Arithmetic
+easy_0275,What is 30 + 99?,Easy,Elementary,K-8,Arithmetic
+hard_0050,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0176,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0375,Calculate 74 - 11,Easy,Elementary,K-8,General
+easy_0702,Calculate 38 - 16,Easy,Elementary,K-8,General
+medium_0504,Solve: 6x + 18 = 30,Medium,High School,9-12,Algebra
+hard_0181,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0018,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+hard_0120,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+medium_0795,Solve: 3x + 15 = 38,Hard,College,College+,Algebra
+easy_0717,Calculate 80 - 33,Easy,Elementary,K-8,General
+hard_0793,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+medium_0212,What is 8²?,Medium,High School,9-12,General
+hard_0357,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0696,Calculate 61 - 20,Easy,Elementary,K-8,General
+hard_0192,What is ∫x dx?,Hard,College,College+,General
+easy_0263,What is 37 + 39?,Easy,Elementary,K-8,Arithmetic
+easy_0558,Calculate 21 - 45,Easy,Elementary,K-8,General
+hard_0554,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+hard_0478,Calculate ∫e^(2x) dx,Hard,College,College+,General
+hard_0425,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+easy_0740,What is 52 + 79?,Medium,High School,9-12,Arithmetic
+medium_0510,Solve: 4x + 15 = 42,Medium,High School,9-12,Algebra
+hard_0364,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+easy_0628,Find 10 × 3,Easy,Elementary,K-8,General
+easy_0407,What is 61 + 95?,Easy,Elementary,K-8,Arithmetic
+easy_0641,What is 52 + 89?,Easy,Elementary,K-8,Arithmetic
+easy_0610,Find 6 × 3,Easy,Elementary,K-8,General
+medium_0108,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+hard_0288,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0171,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+medium_0169,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+hard_0695,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+hard_0786,Find the derivative of f(x) = cos(3x),Medium,High School,9-12,Calculus
+hard_0591,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+easy_0689,What is 19 + 68?,Easy,Elementary,K-8,Arithmetic
+easy_0170,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+easy_0574,Find 11 × 10,Easy,Elementary,K-8,General
+hard_0424,Calculate ∫x³·ln(x) dx,Hard,College,College+,General
+hard_0066,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0149,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0396,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0036,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+hard_0707,Find the second derivative of cos(3x),Medium,High School,9-12,Calculus
+hard_0441,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+easy_0204,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+easy_0739,Find 8 × 8,Medium,High School,9-12,General
+medium_0356,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0268,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0211,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0001,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+easy_0441,Calculate 94 - 32,Easy,Elementary,K-8,General
+easy_0281,What is 23 + 21?,Easy,Elementary,K-8,Arithmetic
+hard_0438,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0048,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+hard_0724,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+hard_0607,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+easy_0153,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0548,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0666,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+medium_0460,Find x: 4x - 1 = 21,Medium,High School,9-12,General
+easy_0627,Calculate 65 - 43,Easy,Elementary,K-8,General
+hard_0187,What is ∫x dx?,Hard,College,College+,General
+hard_0280,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0440,Prove that √2 is irrational,Medium,High School,9-12,Proof
+hard_0216,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0403,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+easy_0154,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+medium_0680,What is x if 8(x + 11) = 46?,Medium,High School,9-12,Arithmetic
+easy_0458,What is 69 + 41?,Easy,Elementary,K-8,Arithmetic
+hard_0225,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0387,Calculate 72 - 6,Easy,Elementary,K-8,General
+medium_0709,Find x: 3x - 11 = 20,Medium,High School,9-12,General
+medium_0232,What is 8²?,Medium,High School,9-12,General
+hard_0766,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+hard_0392,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+medium_0037,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+medium_0064,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+medium_0640,Find x: 2x - 10 = 47,Medium,High School,9-12,General
+easy_0337,Find 4 × 6,Easy,Elementary,K-8,General
+hard_0772,Calculate ∫ln(x²) dx,Medium,High School,9-12,General
+easy_0012,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0317,What is ∫x dx?,Hard,College,College+,General
+easy_0302,What is 22 + 58?,Easy,Elementary,K-8,Arithmetic
+easy_0137,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,General
+easy_0216,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0264,Calculate 37 - 19,Easy,Elementary,K-8,General
+hard_0017,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,General
+hard_0309,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0177,What is ∫x dx?,Hard,College,College+,General
+medium_0016,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+hard_0071,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,General
+hard_0534,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0744,Solve: 4x + 5 = 38,Hard,College,College+,Algebra
+easy_0462,Calculate 80 - 11,Easy,Elementary,K-8,General
+medium_0722,What is x if 7(x + 5) = 25?,Hard,College,College+,Arithmetic
+easy_0059,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0157,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+easy_0461,What is 80 + 22?,Easy,Elementary,K-8,Arithmetic
+medium_0206,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0577,Find 4 × 2,Easy,Elementary,K-8,General
+medium_0660,Solve: 2x + 16 = 37,Medium,High School,9-12,Algebra
+hard_0712,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,General
+easy_0521,What is 11 + 68?,Easy,Elementary,K-8,General
+medium_0178,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+medium_0226,Solve: 3x = 21,Medium,High School,9-12,Algebra
+medium_0444,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0488,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0248,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0204,What is √25?,Medium,High School,9-12,General
+easy_0494,What is 20 + 33?,Easy,Elementary,K-8,Arithmetic
+easy_0399,Calculate 94 - 35,Easy,Elementary,K-8,General
+easy_0195,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0175,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0321,Calculate 44 - 45,Easy,Elementary,K-8,General
+easy_0409,Find 12 × 7,Easy,Elementary,K-8,General
+easy_0650,What is 99 + 47?,Easy,Elementary,K-8,Arithmetic
+hard_0375,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0445,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+hard_0335,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0591,Solve: 3x + 9 = 29,Medium,High School,9-12,Algebra
+hard_0246,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0457,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+hard_0684,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+easy_0551,What is 36 + 97?,Easy,Elementary,K-8,Arithmetic
+hard_0138,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0641,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+hard_0217,What is ∫x dx?,Hard,College,College+,General
+hard_0532,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+easy_0466,Find 3 × 5,Easy,Elementary,K-8,General
+hard_0756,Find the derivative of f(x) = e^(2x),Medium,High School,9-12,Calculus
+hard_0547,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+medium_0230,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0029,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+hard_0311,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0630,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+easy_0288,Calculate 15 - 34,Easy,Elementary,K-8,General
+hard_0415,Calculate ∫cos(3x) dx,Hard,College,College+,General
+medium_0764,What is x if 2(x + 12) = 28?,Hard,College,College+,Arithmetic
+medium_0239,What is √25?,Medium,High School,9-12,General
+medium_0087,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0158,What is log₂(8)?,Medium,High School,9-12,Logarithms
+hard_0332,What is ∫x dx?,Hard,College,College+,General
+hard_0091,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+medium_0119,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+hard_0166,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0690,Solve: 4x + 6 = 49,Medium,High School,9-12,General
+medium_0619,Find x: 6x - 3 = 13,Medium,High School,9-12,General
+easy_0775,Find 12 × 8,Medium,High School,9-12,General
+hard_0757,Calculate ∫e^(2x) dx,Medium,High School,9-12,General
+easy_0417,Calculate 12 - 42,Easy,Elementary,K-8,General
+easy_0684,Calculate 38 - 17,Easy,Elementary,K-8,General
+hard_0083,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+hard_0691,Calculate ∫tan(x/2) dx,Medium,High School,9-12,Trigonometry
+medium_0081,Find the area of a circle with radius 7,Medium,High School,9-12,General
+easy_0402,Calculate 43 - 38,Easy,Elementary,K-8,General
+easy_0721,Find 5 × 12,Medium,High School,9-12,General
+easy_0286,Find 11 × 6,Easy,Elementary,K-8,General
+hard_0542,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0573,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+easy_0019,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0236,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0616,Find 10 × 7,Easy,Elementary,K-8,General
+hard_0594,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0162,What is √16?,Easy,Elementary,K-8,General
+medium_0196,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0544,Find 6 × 3,Easy,Elementary,K-8,General
+easy_0571,Find 4 × 10,Easy,Elementary,K-8,General
+hard_0685,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,Algebra
+hard_0589,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+hard_0647,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+hard_0681,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+easy_0277,Find 8 × 7,Easy,Elementary,K-8,General
+medium_0670,Find x: 6x - 12 = 14,Medium,High School,9-12,General
+hard_0003,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0026,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+easy_0259,Find 3 × 11,Easy,Elementary,K-8,General
+easy_0480,Calculate 94 - 36,Easy,Elementary,K-8,General
+medium_0695,What is x if 5(x + 12) = 15?,Medium,High School,9-12,Arithmetic
+easy_0761,What is 13 + 59?,Medium,High School,9-12,Arithmetic
+hard_0659,Find the second derivative of sin(x²),Hard,College,College+,General
+hard_0381,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+hard_0523,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0511,Find 6 × 5,Easy,Elementary,K-8,General
+hard_0283,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0280,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0730,Find 6 × 7,Medium,High School,9-12,General
+easy_0339,Calculate 27 - 20,Easy,Elementary,K-8,General
+hard_0587,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+hard_0411,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0351,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0601,Find 5 × 5,Easy,Elementary,K-8,General
+easy_0319,Find 9 × 8,Easy,Elementary,K-8,General
+medium_0603,Solve: 3x + 1 = 15,Medium,High School,9-12,Algebra
+easy_0607,Find 12 × 5,Easy,Elementary,K-8,General
+hard_0055,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+medium_0425,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0711,Calculate 77 - 40,Easy,Elementary,K-8,General
+hard_0475,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+medium_0474,Solve: 6x + 4 = 38,Medium,High School,9-12,Algebra
+easy_0629,What is 59 + 83?,Easy,Elementary,K-8,Arithmetic
+hard_0036,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+medium_0571,Find x: 8x - 4 = 32,Medium,High School,9-12,General
+hard_0795,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,Calculus
+medium_0303,Find 30% of 150,Medium,High School,9-12,Percentages
+ambiguous_0010,"Find the distance between (0,0) and (3,4)",Medium,High School,9-12,Trigonometry
+hard_0780,Find the derivative of f(x) = sin(x²),Medium,High School,9-12,Calculus
+hard_0040,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+hard_0450,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+easy_0522,Calculate 11 - 34,Easy,Elementary,K-8,General
+easy_0119,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+easy_0255,Calculate 41 - 19,Easy,Elementary,K-8,General
+easy_0779,What is 43 + 58?,Medium,High School,9-12,Arithmetic
+easy_0586,Find 10 × 8,Easy,Elementary,K-8,General
+easy_0790,Find 10 × 2,Medium,High School,9-12,General
+hard_0020,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0019,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+medium_0386,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0471,Solve: 5x + 12 = 42,Medium,High School,9-12,Algebra
+hard_0312,What is ∫x dx?,Hard,College,College+,General
+hard_0115,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0533,What is x if 5(x + 11) = 26?,Medium,High School,9-12,Arithmetic
+easy_0208,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+easy_0611,What is 45 + 54?,Easy,Elementary,K-8,Arithmetic
+easy_0342,Calculate 43 - 42,Easy,Elementary,K-8,General
+easy_0535,Find 10 × 6,Easy,Elementary,K-8,General
+hard_0098,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+medium_0540,Solve: 2x + 14 = 16,Medium,High School,9-12,Algebra
+easy_0330,Calculate 18 - 18,Easy,Elementary,K-8,General
+easy_0674,What is 94 + 20?,Easy,Elementary,K-8,Arithmetic
+easy_0405,Calculate 37 - 39,Easy,Elementary,K-8,General
+easy_0388,Find 3 × 7,Easy,Elementary,K-8,General
+medium_0551,What is x if 6(x + 18) = 31?,Medium,High School,9-12,Arithmetic
+easy_0304,Find 6 × 9,Easy,Elementary,K-8,General
+medium_0686,What is x if 7(x + 14) = 28?,Medium,High School,9-12,Arithmetic
+easy_0393,Calculate 82 - 10,Easy,Elementary,K-8,General
+easy_0660,Calculate 48 - 30,Easy,Elementary,K-8,General
+medium_0736,Find x: 8x - 19 = 47,Hard,College,College+,General
+easy_0599,What is 14 + 70?,Easy,Elementary,K-8,Arithmetic
+easy_0256,Find 4 × 3,Easy,Elementary,K-8,General
+ambiguous_0016,"Find the perimeter of a triangle with sides 3, 4, 5",Easy,Elementary,K-8,Geometry
+hard_0118,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+hard_0049,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,General
+medium_0261,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0063,Find 144 ÷ 12,Easy,Elementary,K-8,General
+easy_0207,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0088,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0556,Find x: 4x - 14 = 13,Medium,High School,9-12,General
+hard_0136,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0505,Find x: 6x - 18 = 30,Medium,High School,9-12,General
+hard_0778,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+medium_0274,What is √25?,Medium,High School,9-12,General
+medium_0647,What is x if 2(x + 8) = 35?,Medium,High School,9-12,Arithmetic
+easy_0087,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+hard_0687,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+easy_0380,What is 29 + 57?,Easy,Elementary,K-8,Arithmetic
+easy_0053,Find 144 ÷ 12,Easy,Elementary,K-8,General
+hard_0799,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+hard_0754,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+easy_0206,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0477,Calculate 68 - 23,Easy,Elementary,K-8,General
+medium_0500,What is x if 3(x + 3) = 18?,Medium,High School,9-12,Arithmetic
+hard_0243,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0146,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0013,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+hard_0233,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0257,What is ∫x dx?,Hard,College,College+,General
+hard_0104,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+easy_0203,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+easy_0054,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+hard_0464,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+easy_0252,Calculate 91 - 12,Easy,Elementary,K-8,General
+easy_0346,Find 5 × 4,Easy,Elementary,K-8,General
+hard_0045,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+easy_0092,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0461,Find the second derivative of x³·ln(x),Hard,College,College+,General
+easy_0348,Calculate 75 - 36,Easy,Elementary,K-8,General
+hard_0038,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0101,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0581,What is x if 3(x + 14) = 45?,Medium,High School,9-12,Arithmetic
+easy_0501,Calculate 25 - 41,Easy,Elementary,K-8,General
+hard_0261,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0179,What is the derivative of x²?,Medium,High School,9-12,Calculus
+easy_0439,Find 3 × 3,Easy,Elementary,K-8,General
+ambiguous_0014,Calculate sin(45°),Medium,High School,9-12,Trigonometry
+medium_0290,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0629,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+medium_0034,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+easy_0209,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+medium_0611,What is x if 5(x + 14) = 39?,Medium,High School,9-12,Arithmetic
+hard_0387,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+hard_0077,Prove that there are infinitely many prime numbers,Hard,College,College+,General
+medium_0359,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0619,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0346,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0249,What is √25?,Medium,High School,9-12,General
+medium_0167,What is log₂(8)?,Medium,High School,9-12,General
+hard_0596,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+medium_0285,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0344,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0198,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0209,What is √25?,Medium,High School,9-12,General
+easy_0253,Find 2 × 6,Easy,Elementary,K-8,General
+easy_0336,Calculate 92 - 34,Easy,Elementary,K-8,General
+medium_0675,Solve: 2x + 15 = 14,Medium,High School,9-12,Algebra
+hard_0405,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+medium_0010,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+hard_0284,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0708,Solve: 3x + 11 = 20,Medium,High School,9-12,Algebra
+hard_0762,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,General
+medium_0234,What is √25?,Medium,High School,9-12,General
+medium_0473,What is x if 5(x + 12) = 42?,Medium,High School,9-12,Arithmetic
+medium_0100,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+medium_0300,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0011,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+easy_0418,Find 10 × 5,Easy,Elementary,K-8,General
+medium_0457,Find x: 8x - 8 = 47,Medium,High School,9-12,General
+easy_0537,Calculate 88 - 46,Easy,Elementary,K-8,General
+easy_0744,Calculate 17 - 18,Medium,High School,9-12,General
+medium_0502,Find x: 4x - 20 = 50,Medium,High School,9-12,General
+easy_0364,Find 12 × 10,Easy,Elementary,K-8,General
+hard_0009,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+easy_0110,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+medium_0302,What is 8²?,Medium,High School,9-12,General
+medium_0667,Find x: 6x - 8 = 42,Medium,High School,9-12,General
+hard_0253,Solve: x² = 16,Hard,College,College+,General
+medium_0262,What is 8²?,Medium,High School,9-12,General
+hard_0281,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0372,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0561,Solve: 4x + 4 = 46,Medium,High School,9-12,Algebra
+medium_0030,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+hard_0090,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+hard_0739,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+easy_0197,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0433,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0782,What is x if 4(x + 20) = 40?,Hard,College,College+,Arithmetic
+medium_0455,Prove that √2 is irrational,Medium,High School,9-12,General
+easy_0102,What is √16?,Easy,Elementary,K-8,General
+medium_0629,What is x if 5(x + 14) = 41?,Medium,High School,9-12,Arithmetic
+easy_0518,What is 48 + 68?,Easy,Elementary,K-8,General
+medium_0431,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0513,Calculate 95 - 25,Easy,Elementary,K-8,General
+medium_0076,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+medium_0491,What is x if 7(x + 4) = 41?,Medium,High School,9-12,Arithmetic
+hard_0717,Find the derivative of f(x) = sin(x²),Medium,High School,9-12,Calculus
+ambiguous_0015,What is log₁₀(100)?,Medium,High School,9-12,Logarithms
+medium_0223,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0093,Find 144 ÷ 12,Easy,Elementary,K-8,General
+hard_0171,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0385,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0420,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0334,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0407,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0127,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+medium_0288,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0725,What is x if 2(x + 5) = 26?,Hard,College,College+,Arithmetic
+hard_0520,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+easy_0732,Calculate 50 - 39,Medium,High School,9-12,General
+easy_0045,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+medium_0405,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0682,Find x: 5x - 19 = 35,Medium,High School,9-12,General
+easy_0481,Find 4 × 5,Easy,Elementary,K-8,General
+easy_0061,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+easy_0526,Find 10 × 5,Easy,Elementary,K-8,General
+medium_0487,Find x: 5x - 13 = 37,Medium,High School,9-12,General
+medium_0366,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0224,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0712,Find 11 × 7,Easy,Elementary,K-8,General
+hard_0790,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+medium_0088,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+easy_0020,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0080,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+hard_0696,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,Calculus
+easy_0436,Find 5 × 9,Easy,Elementary,K-8,General
+medium_0514,Find x: 6x - 14 = 16,Medium,High School,9-12,General
+hard_0242,What is ∫x dx?,Hard,College,College+,General
+medium_0200,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0129,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+easy_0315,Calculate 87 - 45,Easy,Elementary,K-8,General
+hard_0571,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+hard_0751,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,Algebra
+easy_0132,What is √16?,Easy,Elementary,K-8,General
+medium_0535,Find x: 4x - 5 = 40,Medium,High School,9-12,General
+easy_0122,What is √16?,Easy,Elementary,K-8,General
+medium_0666,Solve: 6x + 8 = 42,Medium,High School,9-12,Algebra
+easy_0709,Find 9 × 12,Easy,Elementary,K-8,General
+medium_0617,What is x if 4(x + 11) = 46?,Medium,High School,9-12,Arithmetic
+medium_0304,What is √25?,Medium,High School,9-12,General
+medium_0730,Find x: 3x - 3 = 21,Hard,College,College+,General
+hard_0376,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+medium_0382,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0635,What is 78 + 97?,Easy,Elementary,K-8,General
+easy_0320,What is 44 + 91?,Easy,Elementary,K-8,Arithmetic
+easy_0357,Calculate 59 - 29,Easy,Elementary,K-8,General
+easy_0492,Calculate 77 - 15,Easy,Elementary,K-8,General
+easy_0669,Calculate 69 - 33,Easy,Elementary,K-8,General
+easy_0135,What is 7² - 3²?,Easy,Elementary,K-8,General
+medium_0004,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+hard_0721,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,Algebra
+medium_0341,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,General
+medium_0483,Solve: 5x + 1 = 13,Medium,High School,9-12,Algebra
+medium_0210,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0579,Solve: 3x + 14 = 45,Medium,High School,9-12,Algebra
+hard_0444,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0582,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0706,Find x: 8x - 10 = 31,Medium,High School,9-12,General
+hard_0652,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+easy_0227,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,General
+hard_0408,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0159,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0632,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+easy_0105,What is 7² - 3²?,Easy,Elementary,K-8,General
+hard_0175,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0340,Calculate ∫x²·e^x dx,Hard,College,College+,General
+medium_0113,What is log₂(8)?,Medium,High School,9-12,Logarithms
+easy_0497,What is 18 + 96?,Easy,Elementary,K-8,Arithmetic
+easy_0760,Find 8 × 9,Medium,High School,9-12,General
+easy_0289,Find 10 × 3,Easy,Elementary,K-8,General
+hard_0784,Calculate ∫e^(2x) dx,Medium,High School,9-12,General
+easy_0719,What is 67 + 43?,Easy,Elementary,K-8,Arithmetic
+hard_0453,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0160,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0492,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+medium_0569,What is x if 7(x + 16) = 24?,Medium,High School,9-12,Arithmetic
+easy_0548,What is 46 + 87?,Easy,Elementary,K-8,General
+hard_0504,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0372,Calculate 10 - 21,Easy,Elementary,K-8,General
+hard_0490,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0040,Calculate sin(30°),Easy,Elementary,K-8,General
+medium_0353,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0331,Find 11 × 7,Easy,Elementary,K-8,General
+hard_0442,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+hard_0662,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+hard_0694,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+easy_0097,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+easy_0188,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+easy_0675,Calculate 94 - 10,Easy,Elementary,K-8,General
+easy_0199,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+ambiguous_0007,Solve: x² - 9 = 0,Medium,High School,9-12,Algebra
+medium_0251,Solve: 3x = 21,Medium,High School,9-12,Algebra
+medium_0713,What is x if 2(x + 17) = 50?,Medium,High School,9-12,Arithmetic
+hard_0750,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+easy_0715,Find 10 × 8,Easy,Elementary,K-8,General
+hard_0338,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0207,What is ∫x dx?,Hard,College,College+,General
+hard_0202,What is ∫x dx?,Hard,College,College+,General
+hard_0278,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0426,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0763,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+easy_0055,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0255,Calculate the area under y = x from 0 to 2,Hard,College,College+,General
+medium_0494,What is x if 7(x + 15) = 14?,Medium,High School,9-12,Arithmetic
+easy_0139,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+easy_0473,What is 58 + 10?,Easy,Elementary,K-8,Arithmetic
+hard_0675,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+hard_0628,Calculate ∫x³·ln(x) dx,Hard,College,College+,General
+medium_0352,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+hard_0452,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+hard_0223,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0655,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+hard_0531,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+easy_0590,What is 32 + 62?,Easy,Elementary,K-8,Arithmetic
+hard_0159,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0383,What is 77 + 10?,Easy,Elementary,K-8,Arithmetic
+easy_0686,What is 15 + 41?,Easy,Elementary,K-8,Arithmetic
+hard_0184,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0765,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,Calculus
+easy_0265,Find 10 × 11,Easy,Elementary,K-8,General
+hard_0516,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+easy_0580,Find 2 × 7,Easy,Elementary,K-8,General
+medium_0268,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0555,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+medium_0726,Solve: 3x + 6 = 48,Hard,College,College+,Algebra
+hard_0129,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0087,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+easy_0505,Find 11 × 3,Easy,Elementary,K-8,General
+medium_0534,Solve: 4x + 5 = 40,Medium,High School,9-12,Algebra
+medium_0311,Solve: 3x = 21,Medium,High School,9-12,Algebra
+medium_0673,Find x: 5x - 2 = 37,Medium,High School,9-12,General
+easy_0251,What is 91 + 24?,Easy,Elementary,K-8,Arithmetic
+medium_0733,Find x: 8x - 16 = 39,Hard,College,College+,General
+easy_0504,Calculate 86 - 7,Easy,Elementary,K-8,General
+hard_0774,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,General
+easy_0428,What is 40 + 45?,Easy,Elementary,K-8,Arithmetic
+hard_0285,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0049,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+easy_0670,Find 9 × 12,Easy,Elementary,K-8,General
+hard_0126,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+medium_0728,What is x if 3(x + 6) = 48?,Hard,College,College+,Arithmetic
+hard_0526,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+easy_0656,What is 96 + 32?,Easy,Elementary,K-8,Arithmetic
+easy_0308,What is 55 + 36?,Easy,Elementary,K-8,Arithmetic
+easy_0269,What is 99 + 79?,Easy,Elementary,K-8,Arithmetic
+medium_0065,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+medium_0245,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0028,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+hard_0427,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+hard_0262,What is ∫x dx?,Hard,College,College+,General
+medium_0222,What is 8²?,Medium,High School,9-12,General
+medium_0685,Find x: 7x - 14 = 28,Medium,High School,9-12,General
+hard_0738,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,Calculus
+easy_0600,Calculate 14 - 35,Easy,Elementary,K-8,General
+medium_0772,Find x: 5x - 19 = 45,Hard,College,College+,General
+easy_0044,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+easy_0774,Calculate 13 - 10,Medium,High School,9-12,General
+medium_0593,What is x if 3(x + 9) = 29?,Medium,High School,9-12,Arithmetic
+medium_0612,Solve: 4x + 6 = 33,Medium,High School,9-12,General
+easy_0391,Find 2 × 5,Easy,Elementary,K-8,General
+hard_0775,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+hard_0377,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0141,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0408,Find the derivative of sin(x),Medium,High School,9-12,General
+easy_0474,Calculate 58 - 5,Easy,Elementary,K-8,General
+medium_0749,What is x if 2(x + 16) = 38?,Hard,College,College+,Arithmetic
+medium_0071,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+easy_0743,What is 17 + 36?,Medium,High School,9-12,Arithmetic
+medium_0309,What is √25?,Medium,High School,9-12,General
+hard_0600,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0420,Calculate 85 - 19,Easy,Elementary,K-8,General
+medium_0668,What is x if 6(x + 8) = 42?,Medium,High School,9-12,General
+hard_0014,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+easy_0385,Find 11 × 7,Easy,Elementary,K-8,General
+medium_0769,Find x: 6x - 17 = 34,Hard,College,College+,General
+hard_0787,Calculate ∫cos(3x) dx,Medium,High School,9-12,Trigonometry
+medium_0159,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0712,Find x: 2x - 17 = 50,Medium,High School,9-12,General
+hard_0437,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+hard_0527,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+medium_0637,Find x: 2x - 12 = 37,Medium,High School,9-12,General
+hard_0209,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0358,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+medium_0511,Find x: 4x - 15 = 42,Medium,High School,9-12,General
+easy_0602,What is 68 + 54?,Easy,Elementary,K-8,Arithmetic
+medium_0007,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+hard_0511,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+easy_0435,Calculate 83 - 35,Easy,Elementary,K-8,General
+easy_0168,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0086,What is log₂(8)?,Medium,High School,9-12,Logarithms
+easy_0454,Find 10 × 9,Easy,Elementary,K-8,General
+easy_0426,Calculate 14 - 26,Easy,Elementary,K-8,General
+hard_0140,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0638,What is x if 2(x + 12) = 37?,Medium,High School,9-12,Arithmetic
+easy_0221,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0692,What is x if 4(x + 6) = 49?,Medium,High School,9-12,Arithmetic
+medium_0370,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0781,Find 7 × 5,Medium,High School,9-12,General
+hard_0414,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0731,What is x if 3(x + 3) = 21?,Hard,College,College+,Arithmetic
+medium_0184,What is √25?,Medium,High School,9-12,General
+medium_0080,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+easy_0013,Find 144 ÷ 12,Easy,Elementary,K-8,General
+medium_0335,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0499,Find x: 3x - 3 = 18,Medium,High School,9-12,General
+medium_0117,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+hard_0703,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+easy_0734,What is 29 + 39?,Medium,High School,9-12,Arithmetic
+hard_0709,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+medium_0794,What is x if 7(x + 6) = 12?,Hard,College,College+,Arithmetic
+hard_0613,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0018,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+easy_0058,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+easy_0524,What is 22 + 19?,Easy,Elementary,K-8,Arithmetic
+hard_0429,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+hard_0057,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0206,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0004,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0791,What is 54 + 38?,Medium,High School,9-12,Arithmetic
+easy_0404,What is 37 + 79?,Easy,Elementary,K-8,General
+easy_0525,Calculate 22 - 9,Easy,Elementary,K-8,General
+medium_0156,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+medium_0235,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0319,Find the slope of y = 2x + 3,Hard,College,College+,General
+easy_0798,Calculate 35 - 6,Medium,High School,9-12,General
+hard_0033,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+easy_0086,What is 2³?,Easy,Elementary,K-8,General
+medium_0137,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0271,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0781,Calculate ∫sin(x²) dx,Medium,High School,9-12,Algebra
+hard_0308,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0231,Solve: 3x = 21,Medium,High School,9-12,General
+medium_0542,What is x if 2(x + 14) = 16?,Medium,High School,9-12,Arithmetic
+hard_0598,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+medium_0459,Solve: 4x + 1 = 21,Medium,High School,9-12,Algebra
+easy_0657,Calculate 96 - 16,Easy,Elementary,K-8,General
+medium_0771,Solve: 5x + 19 = 45,Hard,College,College+,Algebra
+easy_0057,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+medium_0107,What is the derivative of x²?,Medium,High School,9-12,Calculus
+hard_0371,Find the second derivative of tan(x/2),Hard,College,College+,General
+hard_0024,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+easy_0457,Find 4 × 6,Easy,Elementary,K-8,General
+hard_0563,Find the second derivative of sin(x²),Hard,College,College+,General
+easy_0633,Calculate 15 - 32,Easy,Elementary,K-8,General
+easy_0412,Find 9 × 3,Easy,Elementary,K-8,General
+hard_0672,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0741,Solve: 6x + 11 = 50,Hard,College,College+,Algebra
+medium_0062,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+easy_0565,Find 4 × 9,Easy,Elementary,K-8,General
+hard_0606,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+medium_0657,Solve: 4x + 11 = 17,Medium,High School,9-12,Algebra
+easy_0042,Calculate 8 × 9,Easy,Elementary,K-8,General
+easy_0491,What is 77 + 30?,Easy,Elementary,K-8,Arithmetic
+easy_0750,Calculate 58 - 35,Medium,High School,9-12,General
+easy_0116,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+hard_0122,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+medium_0763,Find x: 2x - 12 = 28,Hard,College,College+,General
+easy_0453,Calculate 34 - 17,Easy,Elementary,K-8,General
+easy_0747,Calculate 84 - 49,Medium,High School,9-12,General
+hard_0234,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0048,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+medium_0067,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+medium_0755,What is x if 6(x + 2) = 32?,Hard,College,College+,General
+easy_0773,What is 13 + 20?,Medium,High School,9-12,General
+hard_0333,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0060,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+easy_0303,Calculate 22 - 29,Easy,Elementary,K-8,General
+medium_0779,What is x if 8(x + 19) = 22?,Hard,College,College+,Arithmetic
+medium_0597,Solve: 3x + 5 = 46,Medium,High School,9-12,General
+easy_0340,Find 10 × 10,Easy,Elementary,K-8,General
+easy_0520,Find 7 × 3,Easy,Elementary,K-8,General
+easy_0560,What is 15 + 10?,Easy,Elementary,K-8,Arithmetic
+hard_0112,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0005,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+medium_0798,Solve: 6x + 17 = 49,Hard,College,College+,Algebra
+hard_0128,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0470,What is 37 + 61?,Easy,Elementary,K-8,Arithmetic
+easy_0149,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+medium_0513,Solve: 6x + 14 = 16,Medium,High School,9-12,Algebra
+easy_0512,What is 95 + 50?,Easy,Elementary,K-8,Arithmetic
+medium_0315,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0266,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0125,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0309,Calculate 55 - 18,Easy,Elementary,K-8,General
+medium_0664,Find x: 3x - 5 = 34,Medium,High School,9-12,General
+easy_0167,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0665,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0460,Find 3 × 9,Easy,Elementary,K-8,General
+hard_0740,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+medium_0082,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+medium_0746,What is x if 4(x + 5) = 38?,Hard,College,College+,Arithmetic
+hard_0042,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+hard_0570,Find the derivative of f(x) = sin(x²),Hard,College,College+,General
+easy_0036,What is 2³?,Easy,Elementary,K-8,General
+hard_0123,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+medium_0745,Find x: 4x - 5 = 38,Hard,College,College+,General
+hard_0227,What is ∫x dx?,Hard,College,College+,General
+medium_0626,What is x if 2(x + 3) = 27?,Medium,High School,9-12,Arithmetic
+medium_0248,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0284,What is √25?,Medium,High School,9-12,General
+medium_0332,Solve: x³ - 8 = 0,Medium,High School,9-12,General
+medium_0432,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0589,Find 5 × 4,Easy,Elementary,K-8,General
+easy_0325,Find 2 × 5,Easy,Elementary,K-8,General
+easy_0043,Find 144 ÷ 12,Easy,Elementary,K-8,General
+hard_0480,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+easy_0244,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0144,Find the slope of y = 2x + 3,Hard,College,College+,General
+medium_0750,Solve: 7x + 10 = 27,Hard,College,College+,Algebra
+medium_0014,What is log₂(8)?,Easy,Elementary,K-8,General
+medium_0529,Find x: 5x - 4 = 30,Medium,High School,9-12,General
+medium_0277,What is 8²?,Medium,High School,9-12,General
+hard_0670,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0649,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+hard_0658,Calculate ∫sin(x²) dx,Hard,College,College+,General
+hard_0498,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0293,What is 90 + 89?,Easy,Elementary,K-8,Arithmetic
+easy_0549,Calculate 46 - 43,Easy,Elementary,K-8,General
+hard_0409,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0267,What is ∫x dx?,Hard,College,College+,General
+easy_0634,Find 2 × 10,Easy,Elementary,K-8,General
+hard_0369,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+hard_0082,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+easy_0292,Find 10 × 6,Easy,Elementary,K-8,General
+medium_0351,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0144,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+medium_0628,Find x: 5x - 14 = 41,Medium,High School,9-12,General
+medium_0066,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+hard_0491,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0117,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+hard_0043,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+hard_0761,Find the second derivative of cos(3x),Medium,High School,9-12,Calculus
+easy_0233,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0019,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+hard_0469,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+easy_0176,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0314,What is 87 + 91?,Easy,Elementary,K-8,Arithmetic
+medium_0009,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+medium_0252,What is 8²?,Medium,High School,9-12,General
+medium_0632,What is x if 6(x + 15) = 36?,Medium,High School,9-12,Arithmetic
+easy_0312,Calculate 99 - 48,Easy,Elementary,K-8,General
+medium_0605,What is x if 3(x + 1) = 15?,Medium,High School,9-12,Arithmetic
+medium_0283,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0562,Find 7 × 4,Easy,Elementary,K-8,General
+hard_0161,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0394,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+hard_0734,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+medium_0242,What is 8²?,Medium,High School,9-12,General
+medium_0441,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0401,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0335,What is 92 + 68?,Easy,Elementary,K-8,Arithmetic
+medium_0006,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+easy_0662,What is 48 + 46?,Easy,Elementary,K-8,Arithmetic
+hard_0610,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+easy_0352,Find 12 × 4,Easy,Elementary,K-8,General
+medium_0777,Solve: 8x + 19 = 22,Hard,College,College+,General
+hard_0132,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+medium_0700,Find x: 5x - 19 = 35,Medium,High School,9-12,General
+hard_0435,Find the derivative of f(x) = e^(2x),Hard,College,College+,General
+easy_0533,What is 30 + 66?,Easy,Elementary,K-8,Arithmetic
+hard_0079,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+hard_0456,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0022,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+hard_0564,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0686,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+medium_0186,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0194,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+easy_0299,What is 39 + 47?,Easy,Elementary,K-8,Arithmetic
+hard_0447,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+hard_0603,Find the derivative of f(x) = ln(x²),Hard,College,College+,General
+hard_0650,Find the second derivative of sin(x²),Hard,College,College+,General
+easy_0455,What is 27 + 64?,Easy,Elementary,K-8,Arithmetic
+easy_0431,What is 37 + 79?,Easy,Elementary,K-8,Arithmetic
+medium_0434,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0515,What is x if 6(x + 14) = 16?,Medium,High School,9-12,Arithmetic
+hard_0203,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0402,Solve: x³ - 8 = 0,Medium,High School,9-12,General
+easy_0699,Calculate 98 - 5,Easy,Elementary,K-8,General
+medium_0546,Solve: 6x + 2 = 47,Medium,High School,9-12,Algebra
+hard_0143,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0073,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+easy_0643,Find 7 × 12,Easy,Elementary,K-8,General
+medium_0768,Solve: 6x + 17 = 34,Hard,College,College+,Algebra
+medium_0718,Find x: 3x - 12 = 32,Medium,High School,9-12,General
+medium_0096,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+easy_0155,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0509,What is 76 + 50?,Easy,Elementary,K-8,Arithmetic
+medium_0594,Solve: 4x + 12 = 10,Medium,High School,9-12,Algebra
+hard_0232,What is ∫x dx?,Hard,College,College+,General
+medium_0484,Find x: 5x - 1 = 13,Medium,High School,9-12,General
+easy_0283,Find 8 × 3,Easy,Elementary,K-8,General
+hard_0536,Find the second derivative of x³·ln(x),Hard,College,College+,General
+medium_0328,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0789,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+easy_0296,What is 34 + 18?,Easy,Elementary,K-8,Arithmetic
+easy_0184,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+medium_0329,What is √25?,Medium,High School,9-12,General
+hard_0236,Find the derivative of x³,Hard,College,College+,General
+medium_0278,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0090,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0469,Find 9 × 9,Easy,Elementary,K-8,General
+medium_0106,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+hard_0460,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0193,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+medium_0724,Find x: 2x - 5 = 26,Hard,College,College+,General
+hard_0768,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,Calculus
+hard_0729,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+easy_0710,What is 77 + 81?,Easy,Elementary,K-8,Arithmetic
+easy_0690,Calculate 19 - 34,Easy,Elementary,K-8,General
+medium_0020,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+easy_0377,What is 91 + 74?,Easy,Elementary,K-8,General
+hard_0269,Find the slope of y = 2x + 3,Hard,College,College+,General
+medium_0537,Solve: 2x + 3 = 15,Medium,High School,9-12,Algebra
+easy_0300,Calculate 39 - 23,Easy,Elementary,K-8,General
+hard_0328,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0734,What is x if 8(x + 16) = 39?,Hard,College,College+,Arithmetic
+medium_0717,Solve: 3x + 12 = 32,Medium,High School,9-12,Algebra
+medium_0485,What is x if 5(x + 1) = 13?,Medium,High School,9-12,Arithmetic
+easy_0545,What is 23 + 80?,Easy,Elementary,K-8,Arithmetic
+hard_0512,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0107,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+medium_0767,What is x if 2(x + 3) = 49?,Hard,College,College+,Arithmetic
+hard_0501,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0733,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,Algebra
+medium_0800,What is x if 6(x + 17) = 49?,Hard,College,College+,Arithmetic
+medium_0465,Solve: 7x + 14 = 43,Medium,High School,9-12,Algebra
+hard_0625,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+easy_0354,Calculate 97 - 32,Easy,Elementary,K-8,General
+hard_0540,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+hard_0575,Find the second derivative of x³·ln(x),Hard,College,College+,General
+medium_0756,Solve: 6x + 3 = 29,Hard,College,College+,Algebra
+medium_0785,What is x if 6(x + 5) = 13?,Hard,College,College+,Arithmetic
+medium_0757,Find x: 6x - 3 = 29,Hard,College,College+,General
+hard_0156,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0273,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0580,Find x: 3x - 14 = 45,Medium,High School,9-12,General
+medium_0681,Solve: 5x + 19 = 35,Medium,High School,9-12,Algebra
+medium_0369,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0329,What is 18 + 37?,Easy,Elementary,K-8,General
+medium_0373,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0780,Calculate 43 - 29,Medium,High School,9-12,General
+easy_0763,Find 7 × 12,Medium,High School,9-12,General
+easy_0772,Find 11 × 12,Medium,High School,9-12,General
+easy_0215,What is 7² - 3²?,Easy,Elementary,K-8,General
+medium_0634,Find x: 4x - 7 = 42,Medium,High School,9-12,General
+medium_0257,What is 8²?,Medium,High School,9-12,General
+medium_0327,What is 8²?,Medium,High School,9-12,General
+hard_0723,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+hard_0602,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0162,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+easy_0756,Calculate 79 - 43,Medium,High School,9-12,General
+ambiguous_0012,Solve the equation: 2^x = 8,Medium,High School,9-12,General
+hard_0708,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,Calculus
+hard_0056,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0238,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0245,What is 7² - 3²?,Easy,Elementary,K-8,General
+hard_0537,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0543,Solve: 7x + 12 = 18,Medium,High School,9-12,Algebra
+easy_0142,What is √16?,Easy,Elementary,K-8,General
+hard_0337,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+hard_0507,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+ambiguous_0013,"Find the mean of: 5, 10, 15, 20, 25",Easy,Elementary,K-8,Statistics
+medium_0310,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0275,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0722,What is 45 + 76?,Medium,High School,9-12,Arithmetic
+hard_0622,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0664,Find 5 × 8,Easy,Elementary,K-8,General
+hard_0428,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0751,Find 2 × 7,Medium,High School,9-12,General
+medium_0229,What is √25?,Medium,High School,9-12,General
+medium_0720,Solve: 7x + 5 = 25,Medium,High School,9-12,Algebra
+medium_0555,Solve: 4x + 14 = 13,Medium,High School,9-12,Algebra
+hard_0538,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0716,What is x if 2(x + 17) = 42?,Medium,High School,9-12,Arithmetic
+medium_0508,Find x: 5x - 20 = 43,Medium,High School,9-12,General
+medium_0761,What is x if 5(x + 15) = 12?,Hard,College,College+,Arithmetic
+hard_0545,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+easy_0113,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+medium_0314,What is √25?,Medium,High School,9-12,General
+hard_0178,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0425,What is 14 + 52?,Easy,Elementary,K-8,Arithmetic
+hard_0191,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0446,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0559,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+easy_0067,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+medium_0589,Find x: 6x - 9 = 11,Medium,High School,9-12,General
+easy_0789,Calculate 70 - 6,Medium,High School,9-12,General
+medium_0562,Find x: 4x - 4 = 46,Medium,High School,9-12,General
+easy_0003,Find 144 ÷ 12,Easy,Elementary,K-8,General
+medium_0378,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0759,Calculate 38 - 22,Medium,High School,9-12,General
+medium_0610,Find x: 5x - 14 = 39,Medium,High School,9-12,General
+hard_0466,Calculate ∫tan(x/2) dx,Hard,College,College+,General
+easy_0284,What is 55 + 54?,Easy,Elementary,K-8,Arithmetic
+medium_0150,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0324,What is √25?,Medium,High School,9-12,General
+easy_0050,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+hard_0389,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+medium_0595,Find x: 4x - 12 = 10,Medium,High School,9-12,General
+easy_0625,Find 7 × 7,Easy,Elementary,K-8,General
+medium_0183,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0435,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0524,What is x if 5(x + 8) = 36?,Medium,High School,9-12,Arithmetic
+medium_0398,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0606,Calculate 38 - 6,Easy,Elementary,K-8,General
+hard_0089,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+hard_0148,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0549,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+medium_0033,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+hard_0485,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0171,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+easy_0493,Find 2 × 10,Easy,Elementary,K-8,General
+medium_0215,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0680,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+hard_0174,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0182,What is 8²?,Medium,High School,9-12,General
+hard_0097,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+hard_0054,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+hard_0028,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+medium_0233,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0614,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+easy_0083,Find 144 ÷ 12,Easy,Elementary,K-8,General
+hard_0380,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0056,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+easy_0011,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0637,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+easy_0456,Calculate 27 - 32,Easy,Elementary,K-8,General
+medium_0090,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+hard_0158,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0508,Find 11 × 11,Easy,Elementary,K-8,General
+easy_0506,What is 63 + 94?,Easy,Elementary,K-8,Arithmetic
+medium_0077,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+hard_0293,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0572,What is 14 + 57?,Easy,Elementary,K-8,Arithmetic
+medium_0148,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+medium_0765,Solve: 2x + 3 = 49,Hard,College,College+,Algebra
+easy_0444,Calculate 62 - 34,Easy,Elementary,K-8,General
+medium_0627,Solve: 5x + 14 = 41,Medium,High School,9-12,Algebra
+medium_0269,What is √25?,Medium,High School,9-12,General
+ambiguous_0006,What is ∫x dx?,Hard,College,College+,General
+hard_0440,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+easy_0471,Calculate 37 - 30,Easy,Elementary,K-8,General
+easy_0349,Find 3 × 2,Easy,Elementary,K-8,General
+easy_0322,Find 10 × 5,Easy,Elementary,K-8,General
+easy_0605,What is 38 + 13?,Easy,Elementary,K-8,Arithmetic
+easy_0451,Find 3 × 5,Easy,Elementary,K-8,General
+medium_0790,Find x: 7x - 3 = 42,Hard,College,College+,General
+hard_0324,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0524,Find the second derivative of x³·ln(x),Hard,College,College+,General
+medium_0140,What is log₂(8)?,Medium,High School,9-12,Logarithms
+hard_0264,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0609,Solve: 5x + 14 = 39,Medium,High School,9-12,Algebra
+medium_0320,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0575,What is 28 + 65?,Easy,Elementary,K-8,Arithmetic
+easy_0123,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+easy_0066,What is 2³?,Easy,Elementary,K-8,General
+hard_0229,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0433,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0415,Find 3 × 7,Easy,Elementary,K-8,General
+easy_0553,Find 12 × 6,Easy,Elementary,K-8,General
+easy_0735,Calculate 29 - 19,Medium,High School,9-12,General
+easy_0398,What is 94 + 70?,Easy,Elementary,K-8,General
+medium_0138,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+easy_0280,Find 5 × 7,Easy,Elementary,K-8,General
+easy_0765,Calculate 96 - 30,Medium,High School,9-12,General
+hard_0388,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+hard_0487,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+hard_0742,Calculate ∫ln(x²) dx,Medium,High School,9-12,General
+hard_0431,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0297,Calculate 34 - 9,Easy,Elementary,K-8,General
+medium_0093,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+medium_0705,Solve: 8x + 10 = 31,Medium,High School,9-12,Algebra
+hard_0286,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0313,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0556,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+hard_0769,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+hard_0459,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+easy_0410,What is 66 + 76?,Easy,Elementary,K-8,Arithmetic
+medium_0045,Find the area of a circle with radius 7,Easy,Elementary,K-8,General
+easy_0486,Calculate 79 - 8,Easy,Elementary,K-8,General
+hard_0513,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+hard_0484,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+medium_0342,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+ambiguous_0005,Find the derivative of x²,Medium,High School,9-12,General
+easy_0472,Find 2 × 4,Easy,Elementary,K-8,General
+medium_0345,Prove that √2 is irrational,Medium,High School,9-12,Proof
+hard_0783,Find the derivative of f(x) = e^(2x),Medium,High School,9-12,Calculus
+medium_0059,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+hard_0221,Find the derivative of x³,Hard,College,College+,General
+medium_0111,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+hard_0101,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+hard_0218,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0702,Solve: 6x + 3 = 35,Medium,High School,9-12,Algebra
+medium_0255,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0366,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0314,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0416,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0170,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0301,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0668,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+easy_0214,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+medium_0367,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0797,What is x if 3(x + 15) = 38?,Hard,College,College+,Arithmetic
+easy_0685,Find 4 × 2,Easy,Elementary,K-8,General
+easy_0515,What is 60 + 26?,Easy,Elementary,K-8,Arithmetic
+hard_0391,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+hard_0358,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+easy_0584,What is 23 + 55?,Easy,Elementary,K-8,Arithmetic
+easy_0746,What is 84 + 99?,Medium,High School,9-12,Arithmetic
+hard_0307,What is ∫x dx?,Hard,College,College+,General
+hard_0773,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+easy_0328,Find 8 × 6,Easy,Elementary,K-8,General
+medium_0707,What is x if 8(x + 10) = 31?,Medium,High School,9-12,Arithmetic
+medium_0669,Solve: 6x + 12 = 14,Medium,High School,9-12,Algebra
+medium_0688,Find x: 2x - 13 = 11,Medium,High School,9-12,General
+medium_0475,Find x: 6x - 4 = 38,Medium,High School,9-12,General
+easy_0231,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+easy_0397,Find 4 × 4,Easy,Elementary,K-8,General
+medium_0791,What is x if 7(x + 3) = 42?,Hard,College,College+,Arithmetic
+medium_0691,Find x: 4x - 6 = 49,Medium,High School,9-12,General
+hard_0640,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0699,Solve: 5x + 19 = 35,Medium,High School,9-12,Algebra
+hard_0252,What is ∫x dx?,Hard,College,College+,General
+medium_0240,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0676,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0742,Find 9 × 8,Medium,High School,9-12,General
+easy_0196,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+medium_0677,What is x if 2(x + 15) = 14?,Medium,High School,9-12,General
+hard_0347,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+easy_0394,Find 3 × 9,Easy,Elementary,K-8,General
+easy_0483,Calculate 47 - 18,Easy,Elementary,K-8,General
+medium_0343,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0010,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+medium_0058,Calculate sin(30°),Easy,Elementary,K-8,General
+easy_0713,What is 66 + 88?,Easy,Elementary,K-8,Arithmetic
+easy_0617,What is 13 + 24?,Easy,Elementary,K-8,Arithmetic
+easy_0181,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+hard_0298,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0648,Solve: 6x + 2 = 10,Medium,High School,9-12,Algebra
+medium_0552,Solve: 7x + 4 = 36,Medium,High School,9-12,Algebra
+hard_0193,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0490,Find 9 × 10,Easy,Elementary,K-8,General
+medium_0044,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+medium_0123,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0478,Find x: 6x - 8 = 49,Medium,High School,9-12,General
+hard_0623,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0401,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0423,Calculate 90 - 8,Easy,Elementary,K-8,General
+hard_0599,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+hard_0572,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+medium_0053,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+easy_0582,Calculate 36 - 48,Easy,Elementary,K-8,General
+hard_0121,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,General
+easy_0368,What is 47 + 65?,Easy,Elementary,K-8,Arithmetic
+hard_0580,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0014,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+easy_0166,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+medium_0198,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0070,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+easy_0324,Calculate 97 - 25,Easy,Elementary,K-8,General
+easy_0771,Calculate 60 - 42,Medium,High School,9-12,General
+easy_0205,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0274,Find 6 × 2,Easy,Elementary,K-8,General
+easy_0084,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+medium_0392,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0499,Find 5 × 8,Easy,Elementary,K-8,General
+medium_0099,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+easy_0338,What is 27 + 41?,Easy,Elementary,K-8,Arithmetic
+medium_0334,What is the integral of 2x?,Medium,High School,9-12,General
+hard_0688,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+easy_0345,Calculate 61 - 28,Easy,Elementary,K-8,General
+hard_0562,Calculate ∫sin(x²) dx,Hard,College,College+,General
+medium_0470,What is x if 2(x + 3) = 40?,Medium,High School,9-12,Arithmetic
+hard_0343,Calculate ∫e^(2x) dx,Hard,College,College+,General
+medium_0442,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+hard_0638,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+easy_0688,Find 9 × 11,Easy,Elementary,K-8,General
+hard_0086,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0517,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+hard_0727,Calculate ∫tan(x/2) dx,Medium,High School,9-12,General
+easy_0437,What is 62 + 34?,Easy,Elementary,K-8,Arithmetic
+easy_0659,What is 48 + 61?,Easy,Elementary,K-8,Arithmetic
+hard_0062,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+medium_0318,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0380,Prove that √2 is irrational,Medium,High School,9-12,General
+easy_0248,What is the volume of a cube with side 5?,Easy,Elementary,K-8,General
+hard_0593,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+medium_0024,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+easy_0691,Find 8 × 12,Easy,Elementary,K-8,General
+medium_0073,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+medium_0517,Find x: 8x - 4 = 45,Medium,High School,9-12,General
+hard_0463,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+easy_0452,What is 34 + 34?,Easy,Elementary,K-8,Arithmetic
+medium_0419,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0219,What is √25?,Medium,High School,9-12,General
+easy_0234,Calculate 15% of 240,Easy,Elementary,K-8,General
+medium_0598,Find x: 3x - 5 = 46,Medium,High School,9-12,General
+easy_0131,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+hard_0198,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0258,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0452,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0135,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+medium_0674,What is x if 5(x + 2) = 37?,Medium,High School,9-12,Arithmetic
+easy_0630,Calculate 59 - 41,Easy,Elementary,K-8,General
+hard_0730,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+easy_0353,What is 97 + 64?,Easy,Elementary,K-8,Arithmetic
+medium_0742,Find x: 6x - 11 = 50,Hard,College,College+,General
+easy_0268,Find 5 × 12,Easy,Elementary,K-8,General
+easy_0498,Calculate 18 - 48,Easy,Elementary,K-8,General
+ambiguous_0020,Find x: x/4 = 7,Medium,High School,9-12,General
+medium_0166,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+easy_0040,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+hard_0620,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0330,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0486,Solve: 5x + 13 = 37,Medium,High School,9-12,Algebra
+easy_0148,What is the volume of a cube with side 5?,Easy,Elementary,K-8,General
+easy_0478,Find 8 × 10,Easy,Elementary,K-8,General
+medium_0387,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+hard_0141,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0299,What is √25?,Medium,High School,9-12,General
+medium_0139,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+hard_0196,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0434,What is 83 + 70?,Easy,Elementary,K-8,Arithmetic
+easy_0243,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0300,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0088,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+medium_0651,Solve: 3x + 10 = 23,Medium,High School,9-12,General
+easy_0115,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0695,What is 61 + 41?,Easy,Elementary,K-8,Arithmetic
+hard_0764,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+easy_0034,What is 25% of 80?,Easy,Elementary,K-8,General
+medium_0121,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+hard_0699,Find the derivative of f(x) = sin(x²),Medium,High School,9-12,Calculus
+medium_0224,What is √25?,Medium,High School,9-12,General
+hard_0169,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0076,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0130,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+easy_0797,What is 35 + 12?,Medium,High School,9-12,Arithmetic
+medium_0202,What is 8²?,Medium,High School,9-12,General
+hard_0567,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+medium_0415,Prove that √2 is irrational,Medium,High School,9-12,Proof
+hard_0417,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+hard_0557,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+easy_0074,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+easy_0287,What is 15 + 68?,Easy,Elementary,K-8,Arithmetic
+easy_0389,What is 49 + 40?,Easy,Elementary,K-8,Arithmetic
+medium_0097,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+medium_0496,Find x: 2x - 11 = 48,Medium,High School,9-12,General
+hard_0063,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+hard_0669,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+medium_0530,What is x if 5(x + 4) = 30?,Medium,High School,9-12,Arithmetic
+hard_0002,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0219,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0265,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0613,Find 12 × 10,Easy,Elementary,K-8,General
+easy_0392,What is 82 + 20?,Easy,Elementary,K-8,Arithmetic
+hard_0204,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0081,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+medium_0336,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0362,What is 97 + 24?,Easy,Elementary,K-8,Arithmetic
+easy_0416,What is 12 + 85?,Easy,Elementary,K-8,General
+easy_0594,Calculate 52 - 31,Easy,Elementary,K-8,General
+medium_0142,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+easy_0165,What is 7² - 3²?,Easy,Elementary,K-8,General
+hard_0410,Find the second derivative of tan(x/2),Hard,College,College+,General
+medium_0295,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0749,What is 58 + 71?,Medium,High School,9-12,Arithmetic
+hard_0153,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0495,Solve: 2x + 11 = 48,Medium,High School,9-12,Algebra
+easy_0114,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0213,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0621,Calculate 84 - 21,Easy,Elementary,K-8,General
+hard_0374,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0105,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,General
+medium_0297,What is 8²?,Medium,High School,9-12,General
+hard_0194,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0249,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0205,Calculate the area under y = x from 0 to 2,Hard,College,College+,General
+hard_0046,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+hard_0506,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+hard_0274,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0307,What is 8²?,Medium,High School,9-12,General
+easy_0144,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0116,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+medium_0094,Calculate sin(30°),Medium,High School,9-12,General
+medium_0180,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+medium_0205,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0755,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+easy_0008,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+hard_0230,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0035,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+easy_0676,Find 6 × 10,Easy,Elementary,K-8,General
+easy_0311,What is 99 + 97?,Easy,Elementary,K-8,Arithmetic
+easy_0546,Calculate 23 - 40,Easy,Elementary,K-8,General
+easy_0800,What is 40 + 26?,Medium,High School,9-12,Arithmetic
+hard_0127,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+hard_0109,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+medium_0512,What is x if 4(x + 15) = 42?,Medium,High School,9-12,Arithmetic
+medium_0538,Find x: 2x - 3 = 15,Medium,High School,9-12,General
+easy_0305,What is 91 + 56?,Easy,Elementary,K-8,Arithmetic
+medium_0220,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0039,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+medium_0635,What is x if 4(x + 7) = 42?,Medium,High School,9-12,Arithmetic
+easy_0514,Find 5 × 6,Easy,Elementary,K-8,General
+medium_0371,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0145,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0150,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+easy_0072,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0370,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+easy_0531,Calculate 18 - 20,Easy,Elementary,K-8,General
+medium_0105,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+hard_0797,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+medium_0518,What is x if 8(x + 4) = 45?,Medium,High School,9-12,Arithmetic
+medium_0458,What is x if 8(x + 8) = 47?,Medium,High School,9-12,Arithmetic
+hard_0522,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,General
+medium_0084,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+hard_0318,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0069,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,General
+hard_0165,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0582,Solve: 8x + 20 = 49,Medium,High School,9-12,Algebra
+medium_0522,Solve: 5x + 8 = 36,Medium,High School,9-12,Algebra
+easy_0366,Calculate 44 - 46,Easy,Elementary,K-8,General
+medium_0005,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+hard_0006,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+hard_0356,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0208,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0167,What is ∫x dx?,Hard,College,College+,General
+medium_0103,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+easy_0365,What is 44 + 92?,Easy,Elementary,K-8,Arithmetic
+easy_0543,Calculate 23 - 13,Easy,Elementary,K-8,General
+hard_0256,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0124,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0635,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+easy_0796,Find 2 × 5,Medium,High School,9-12,General
+hard_0093,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0297,What is ∫x dx?,Hard,College,College+,General
+hard_0731,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+easy_0152,What is √16?,Easy,Elementary,K-8,General
+easy_0332,What is 37 + 93?,Easy,Elementary,K-8,Arithmetic
+easy_0528,Calculate 74 - 21,Easy,Elementary,K-8,General
+easy_0663,Calculate 48 - 23,Easy,Elementary,K-8,General
+hard_0497,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0075,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+hard_0692,Find the second derivative of tan(x/2),Medium,High School,9-12,Calculus
+hard_0245,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0360,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0156,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+hard_0155,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0471,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+medium_0778,Find x: 8x - 19 = 22,Hard,College,College+,General
+easy_0519,Calculate 48 - 34,Easy,Elementary,K-8,General
+easy_0378,Calculate 91 - 37,Easy,Elementary,K-8,General
+easy_0228,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+easy_0379,Find 11 × 5,Easy,Elementary,K-8,General
+medium_0360,Prove that √2 is irrational,Medium,High School,9-12,Proof
+hard_0486,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0623,What is x if 3(x + 6) = 49?,Medium,High School,9-12,General
+hard_0704,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+hard_0315,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0041,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0306,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0246,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0250,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+medium_0507,Solve: 5x + 20 = 43,Medium,High School,9-12,Algebra
+medium_0428,Find the derivative of sin(x),Medium,High School,9-12,General
+easy_0445,Find 2 × 12,Easy,Elementary,K-8,General
+hard_0785,Find the second derivative of e^(2x),Medium,High School,9-12,Calculus
+medium_0417,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0117,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+easy_0189,Solve: x + 15 = 23,Easy,Elementary,K-8,General
+medium_0469,Find x: 2x - 3 = 40,Medium,High School,9-12,General
+easy_0049,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0070,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0396,Calculate 18 - 39,Easy,Elementary,K-8,General
+easy_0516,Calculate 60 - 13,Easy,Elementary,K-8,General
+hard_0327,What is ∫x dx?,Hard,College,College+,General
+easy_0450,Calculate 61 - 26,Easy,Elementary,K-8,General
+hard_0239,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0294,Find the slope of y = 2x + 3,Hard,College,College+,General
+hard_0770,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+easy_0213,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0430,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0550,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+medium_0043,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+medium_0683,What is x if 5(x + 19) = 35?,Medium,High School,9-12,Arithmetic
+easy_0140,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+easy_0018,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+medium_0578,What is x if 2(x + 9) = 46?,Medium,High School,9-12,Arithmetic
+easy_0022,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0706,Calculate ∫cos(3x) dx,Medium,High School,9-12,Trigonometry
+easy_0642,Calculate 52 - 44,Easy,Elementary,K-8,General
+hard_0052,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+hard_0296,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0588,Solve: 6x + 9 = 11,Medium,High School,9-12,Algebra
+easy_0692,What is 83 + 34?,Easy,Elementary,K-8,Arithmetic
+medium_0265,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0400,Find 10 × 4,Easy,Elementary,K-8,General
+hard_0633,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+medium_0577,Find x: 2x - 9 = 46,Medium,High School,9-12,General
+easy_0496,Find 3 × 11,Easy,Elementary,K-8,General
+medium_0583,Find x: 8x - 20 = 49,Medium,High School,9-12,General
+hard_0214,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0002,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+medium_0397,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0541,Find x: 2x - 14 = 16,Medium,High School,9-12,General
+easy_0523,Find 11 × 11,Easy,Elementary,K-8,General
+hard_0398,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+easy_0547,Find 4 × 6,Easy,Elementary,K-8,General
+hard_0725,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+easy_0687,Calculate 15 - 20,Easy,Elementary,K-8,General
+hard_0346,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+medium_0536,What is x if 4(x + 5) = 40?,Medium,High School,9-12,Arithmetic
+medium_0451,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0100,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+easy_0725,What is 40 + 45?,Medium,High School,9-12,Arithmetic
+medium_0758,What is x if 6(x + 3) = 29?,Hard,College,College+,Arithmetic
+hard_0139,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0173,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0085,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0482,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+medium_0286,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0647,What is 95 + 62?,Easy,Elementary,K-8,Arithmetic
+hard_0758,Find the second derivative of e^(2x),Medium,High School,9-12,Calculus
+easy_0783,Calculate 68 - 25,Medium,High School,9-12,General
+medium_0120,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+easy_0592,Find 2 × 4,Easy,Elementary,K-8,General
+easy_0025,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0124,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0287,What is 8²?,Medium,High School,9-12,General
+medium_0721,Find x: 7x - 5 = 25,Hard,College,College+,General
+easy_0538,Find 10 × 2,Easy,Elementary,K-8,General
+medium_0172,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+hard_0378,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0646,Find x: 2x - 8 = 35,Medium,High School,9-12,General
+hard_0748,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Medium,High School,9-12,Algebra
+hard_0642,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+hard_0449,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0352,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0416,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0618,Calculate 13 - 12,Easy,Elementary,K-8,General
+medium_0176,What is log₂(8)?,Medium,High School,9-12,Logarithms
+medium_0017,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+medium_0151,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+hard_0400,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0700,Calculate ∫sin(x²) dx,Medium,High School,9-12,Algebra
+hard_0384,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0542,What is 23 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0061,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+easy_0112,What is √16?,Easy,Elementary,K-8,General
+easy_0707,What is 68 + 27?,Easy,Elementary,K-8,Arithmetic
+medium_0704,What is x if 6(x + 3) = 35?,Medium,High School,9-12,Arithmetic
+hard_0039,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+easy_0432,Calculate 37 - 39,Easy,Elementary,K-8,General
+easy_0343,Find 8 × 11,Easy,Elementary,K-8,General
+hard_0711,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+hard_0605,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0102,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+hard_0142,What is ∫x dx?,Hard,College,College+,General
+easy_0488,What is 16 + 84?,Easy,Elementary,K-8,General
+easy_0785,What is 45 + 63?,Medium,High School,9-12,Arithmetic
+medium_0046,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+medium_0216,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0078,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+medium_0420,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0298,Find 2 × 12,Easy,Elementary,K-8,General
+easy_0173,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+easy_0703,Find 10 × 9,Easy,Elementary,K-8,General
+easy_0068,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+medium_0281,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0627,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0194,What is √25?,Medium,High School,9-12,General
+hard_0189,Find the slope of y = 2x + 3,Hard,College,College+,General
+medium_0636,Solve: 2x + 12 = 37,Medium,High School,9-12,Algebra
+easy_0536,What is 88 + 93?,Easy,Elementary,K-8,General
+hard_0521,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0560,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0115,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,General
+hard_0367,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+easy_0310,Find 12 × 6,Easy,Elementary,K-8,General
+medium_0714,Solve: 2x + 17 = 42,Medium,High School,9-12,Algebra
+medium_0412,Solve: x³ - 8 = 0,Medium,High School,9-12,General
+easy_0358,Find 11 × 9,Easy,Elementary,K-8,General
+medium_0437,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0229,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0001,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+easy_0030,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0527,What is 74 + 43?,Easy,Elementary,K-8,Arithmetic
+hard_0718,Calculate ∫sin(x²) dx,Medium,High School,9-12,Algebra
+easy_0576,Calculate 28 - 32,Easy,Elementary,K-8,General
+hard_0588,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0393,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+easy_0517,Find 12 × 12,Easy,Elementary,K-8,General
+easy_0570,Calculate 24 - 9,Easy,Elementary,K-8,General
+hard_0656,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0236,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0260,What is 64 + 14?,Easy,Elementary,K-8,Arithmetic
+easy_0169,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+medium_0193,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0588,Calculate 89 - 14,Easy,Elementary,K-8,General
+easy_0056,What is 2³?,Easy,Elementary,K-8,General
+medium_0479,What is x if 6(x + 8) = 49?,Medium,High School,9-12,Arithmetic
+medium_0711,Solve: 2x + 17 = 50,Medium,High School,9-12,Algebra
+easy_0598,Find 3 × 8,Easy,Elementary,K-8,General
+medium_0545,What is x if 7(x + 12) = 18?,Medium,High School,9-12,Arithmetic
+easy_0106,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+medium_0374,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0347,What is 75 + 73?,Easy,Elementary,K-8,Arithmetic
+medium_0385,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0170,What is the derivative of x²?,Medium,High School,9-12,Calculus
+medium_0489,Solve: 7x + 4 = 41,Medium,High School,9-12,Algebra
+hard_0154,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0534,Calculate 30 - 33,Easy,Elementary,K-8,General
+medium_0355,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0689,What is x if 2(x + 13) = 11?,Medium,High School,9-12,Arithmetic
+hard_0705,Find the derivative of f(x) = cos(3x),Medium,High School,9-12,Calculus
+medium_0735,Solve: 8x + 19 = 47,Hard,College,College+,Algebra
+medium_0424,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0624,Solve: 2x + 3 = 27,Medium,High School,9-12,Algebra
+easy_0073,Find 144 ÷ 12,Easy,Elementary,K-8,General
+easy_0344,What is 61 + 56?,Easy,Elementary,K-8,Arithmetic
+hard_0592,Calculate ∫e^(2x) dx,Hard,College,College+,General
+easy_0604,Find 6 × 5,Easy,Elementary,K-8,General
+easy_0723,Calculate 45 - 38,Medium,High School,9-12,General
+medium_0063,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+easy_0679,Find 11 × 7,Easy,Elementary,K-8,General
+medium_0703,Find x: 6x - 3 = 35,Medium,High School,9-12,General
+hard_0182,What is ∫x dx?,Hard,College,College+,General
+hard_0645,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+medium_0250,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0130,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+medium_0161,What is the derivative of x²?,Medium,High School,9-12,Calculus
+easy_0023,Find 144 ÷ 12,Easy,Elementary,K-8,General
+medium_0296,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0704,What is 16 + 81?,Easy,Elementary,K-8,Arithmetic
+hard_0741,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,Calculus
+hard_0689,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+hard_0291,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0388,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+medium_0305,Calculate 12 × 15,Medium,High School,9-12,General
+medium_0498,Solve: 3x + 3 = 18,Medium,High School,9-12,Algebra
+medium_0601,Find x: 7x - 13 = 14,Medium,High School,9-12,General
+hard_0185,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0570,Solve: 8x + 4 = 32,Medium,High School,9-12,Algebra
+ambiguous_0019,Calculate 2⁴ - 2³,Easy,Elementary,K-8,General
+medium_0719,What is x if 3(x + 12) = 32?,Medium,High School,9-12,Arithmetic
+medium_0492,Solve: 7x + 15 = 14,Medium,High School,9-12,Algebra
+hard_0759,Find the derivative of f(x) = cos(3x),Medium,High School,9-12,Calculus
+easy_0503,What is 86 + 15?,Easy,Elementary,K-8,Arithmetic
+easy_0182,What is √16?,Easy,Elementary,K-8,General
+medium_0450,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0272,What is 8²?,Medium,High School,9-12,General
+hard_0282,What is ∫x dx?,Hard,College,College+,General
+medium_0259,What is √25?,Medium,High School,9-12,General
+medium_0153,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+easy_0573,Calculate 14 - 28,Easy,Elementary,K-8,General
+hard_0626,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0738,Solve: 5x + 19 = 50,Hard,College,College+,Algebra
+medium_0279,What is √25?,Medium,High School,9-12,General
+medium_0698,What is x if 5(x + 4) = 25?,Medium,High School,9-12,Arithmetic
+medium_0696,Solve: 5x + 4 = 25,Medium,High School,9-12,Algebra
+easy_0291,Calculate 58 - 10,Easy,Elementary,K-8,General
+easy_0164,Calculate 15% of 240,Easy,Elementary,K-8,General
+medium_0615,Solve: 4x + 11 = 46,Medium,High School,9-12,Algebra
+medium_0187,What is 8²?,Medium,High School,9-12,General
+medium_0389,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0735,Find the derivative of f(x) = tan(x/2),Medium,High School,9-12,Calculus
+hard_0715,Calculate ∫e^(2x) dx,Medium,High School,9-12,General
+hard_0302,What is ∫x dx?,Hard,College,College+,General
+medium_0190,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0800,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+easy_0078,"What is the perimeter of a rectangle: length 8, width 5?",Easy,Elementary,K-8,Trigonometry
+easy_0069,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0752,What is 48 + 59?,Medium,High School,9-12,Arithmetic
+medium_0381,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0319,What is √25?,Medium,High School,9-12,General
+medium_0042,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+hard_0530,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0228,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0659,What is x if 4(x + 11) = 17?,Medium,High School,9-12,Arithmetic
+hard_0505,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+medium_0697,Find x: 5x - 4 = 25,Medium,High School,9-12,General
+medium_0221,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0135,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+easy_0016,What is 2³?,Easy,Elementary,K-8,General
+hard_0760,Calculate ∫cos(3x) dx,Medium,High School,9-12,Trigonometry
+hard_0495,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+easy_0381,Calculate 29 - 28,Easy,Elementary,K-8,General
+easy_0463,Find 2 × 12,Easy,Elementary,K-8,General
+easy_0728,What is 46 + 40?,Medium,High School,9-12,Arithmetic
+hard_0106,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0122,What is log₂(8)?,Medium,High School,9-12,General
+medium_0331,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0069,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+medium_0244,What is √25?,Medium,High School,9-12,General
+medium_0131,What is log₂(8)?,Medium,High School,9-12,Logarithms
+easy_0369,Calculate 47 - 32,Easy,Elementary,K-8,General
+medium_0477,Solve: 6x + 8 = 49,Medium,High School,9-12,Algebra
+medium_0072,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+hard_0231,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0625,Find x: 2x - 3 = 27,Medium,High School,9-12,General
+hard_0249,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0270,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0052,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,General
+hard_0051,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+medium_0516,Solve: 8x + 4 = 45,Medium,High School,9-12,Algebra
+easy_0282,Calculate 23 - 10,Easy,Elementary,K-8,General
+hard_0651,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+easy_0279,Calculate 45 - 14,Easy,Elementary,K-8,General
+medium_0095,What is log₂(8)?,Medium,High School,9-12,Logarithms
+medium_0548,What is x if 6(x + 2) = 47?,Medium,High School,9-12,Arithmetic
+hard_0180,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0678,Solve: 8x + 11 = 46,Medium,High School,9-12,Algebra
+hard_0260,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0033,Find 144 ÷ 12,Easy,Elementary,K-8,General
+hard_0611,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+hard_0541,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0574,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0276,Calculate 30 - 49,Easy,Elementary,K-8,General
+easy_0258,Calculate 96 - 39,Easy,Elementary,K-8,General
+hard_0468,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+easy_0591,Calculate 32 - 31,Easy,Elementary,K-8,General
+hard_0412,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0055,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+easy_0738,Calculate 37 - 9,Medium,High School,9-12,General
+easy_0788,What is 70 + 12?,Medium,High School,9-12,Arithmetic
+medium_0338,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0386,What is 72 + 12?,Easy,Elementary,K-8,Arithmetic
+hard_0631,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+medium_0173,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+easy_0356,What is 59 + 58?,Easy,Elementary,K-8,Arithmetic
+hard_0657,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+easy_0433,Find 4 × 11,Easy,Elementary,K-8,General
+medium_0317,What is 8²?,Medium,High School,9-12,General
+hard_0195,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0782,What is 68 + 51?,Medium,High School,9-12,Arithmetic
+hard_0168,Solve: x² = 16,Hard,College,College+,Algebra
+easy_0784,Find 7 × 8,Medium,High School,9-12,General
+hard_0183,Solve: x² = 16,Hard,College,College+,General
+easy_0652,Find 10 × 4,Easy,Elementary,K-8,General
+medium_0481,Find x: 2x - 17 = 29,Medium,High School,9-12,General
+medium_0008,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+medium_0409,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0639,Solve: 2x + 10 = 47,Medium,High School,9-12,Algebra
+medium_0085,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+hard_0583,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+easy_0064,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+easy_0578,What is 49 + 56?,Easy,Elementary,K-8,Arithmetic
+easy_0225,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0736,Find 8 × 4,Medium,High School,9-12,General
+hard_0081,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,General
+hard_0339,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+medium_0641,What is x if 2(x + 10) = 47?,Medium,High School,9-12,Arithmetic
+easy_0002,Calculate 8 × 9,Easy,Elementary,K-8,General
+easy_0109,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0528,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+hard_0701,Find the second derivative of sin(x²),Medium,High School,9-12,Calculus
+hard_0455,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+easy_0603,Calculate 68 - 27,Easy,Elementary,K-8,General
+easy_0262,Find 2 × 3,Easy,Elementary,K-8,General
+hard_0615,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+medium_0246,Solve: 3x = 21,Medium,High School,9-12,Algebra
+medium_0453,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0017,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+medium_0394,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0183,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+easy_0706,Find 5 × 3,Easy,Elementary,K-8,General
+medium_0671,What is x if 6(x + 12) = 14?,Medium,High School,9-12,Arithmetic
+medium_0091,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+easy_0624,Calculate 86 - 32,Easy,Elementary,K-8,General
+medium_0592,Find x: 3x - 9 = 29,Medium,High School,9-12,General
+hard_0027,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+medium_0368,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+easy_0614,What is 61 + 96?,Easy,Elementary,K-8,Arithmetic
+easy_0649,Find 7 × 8,Easy,Elementary,K-8,General
+medium_0596,What is x if 4(x + 12) = 10?,Medium,High School,9-12,Arithmetic
+easy_0422,What is 90 + 17?,Easy,Elementary,K-8,Arithmetic
+easy_0401,What is 43 + 77?,Easy,Elementary,K-8,General
+medium_0116,What is the derivative of x²?,Medium,High School,9-12,Calculus
+medium_0384,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0489,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0799,Find 11 × 4,Medium,High School,9-12,General
+hard_0713,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+medium_0289,What is √25?,Medium,High School,9-12,General
+medium_0128,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+hard_0345,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+hard_0477,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+easy_0301,Find 3 × 5,Easy,Elementary,K-8,General
+medium_0751,Find x: 7x - 10 = 27,Hard,College,College+,General
+easy_0001,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0663,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,General
+medium_0503,What is x if 4(x + 20) = 50?,Medium,High School,9-12,Arithmetic
+medium_0747,Solve: 2x + 16 = 38,Hard,College,College+,Algebra
+hard_0508,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+easy_0285,Calculate 55 - 27,Easy,Elementary,K-8,General
+hard_0678,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+easy_0446,What is 93 + 92?,Easy,Elementary,K-8,General
+easy_0186,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0126,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+medium_0553,Find x: 7x - 4 = 36,Medium,High School,9-12,General
+medium_0521,What is x if 7(x + 7) = 37?,Medium,High School,9-12,Arithmetic
+medium_0213,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0402,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0777,Calculate 27 - 34,Medium,High School,9-12,General
+hard_0568,Calculate ∫x²·e^x dx,Hard,College,College+,General
+medium_0780,Solve: 4x + 20 = 40,Hard,College,College+,General
+medium_0422,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+hard_0068,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+medium_0604,Find x: 3x - 1 = 15,Medium,High School,9-12,General
+easy_0223,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0539,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0143,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+medium_0032,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+easy_0631,Find 5 × 6,Easy,Elementary,K-8,General
+hard_0779,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+hard_0752,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+hard_0397,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+hard_0421,Calculate ∫x²·e^x dx,Hard,College,College+,General
+medium_0337,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0667,Find 12 × 7,Easy,Elementary,K-8,General
+medium_0149,What is log₂(8)?,Medium,High School,9-12,Logarithms
+hard_0301,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0413,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0342,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+medium_0197,What is 8²?,Medium,High School,9-12,General
+hard_0114,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+hard_0326,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0658,Find x: 4x - 11 = 17,Medium,High School,9-12,General
+medium_0715,Find x: 2x - 17 = 42,Medium,High School,9-12,General
+easy_0160,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+medium_0572,What is x if 8(x + 4) = 32?,Medium,High School,9-12,Arithmetic
+medium_0558,Solve: 4x + 20 = 29,Medium,High School,9-12,Algebra
+easy_0355,Find 11 × 3,Easy,Elementary,K-8,General
+hard_0502,Calculate ∫sin(x²) dx,Hard,College,College+,General
+hard_0199,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0316,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0701,What is 38 + 32?,Easy,Elementary,K-8,General
+hard_0013,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+medium_0362,Solve: x³ - 8 = 0,Medium,High School,9-12,General
+medium_0092,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+hard_0007,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0083,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0411,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0622,Find x: 3x - 6 = 49,Medium,High School,9-12,General
+hard_0067,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+easy_0427,Find 3 × 10,Easy,Elementary,K-8,General
+ambiguous_0002,What is √36?,Medium,High School,9-12,General
+easy_0136,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0787,Find 6 × 3,Medium,High School,9-12,General
+medium_0188,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0566,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0323,Find 30% of 150,Medium,High School,9-12,General
+hard_0529,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0472,Find x: 5x - 12 = 42,Medium,High School,9-12,General
+easy_0489,Calculate 16 - 42,Easy,Elementary,K-8,General
+hard_0732,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,Calculus
+medium_0410,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0021,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+hard_0237,What is ∫x dx?,Hard,College,College+,General
+medium_0292,What is 8²?,Medium,High School,9-12,General
+easy_0619,Find 6 × 4,Easy,Elementary,K-8,General
+hard_0481,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+hard_0323,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0667,Calculate ∫e^(2x) dx,Hard,College,College+,General
+medium_0339,What is the integral of 2x?,Medium,High School,9-12,General
+easy_0668,What is 69 + 66?,Easy,Elementary,K-8,Arithmetic
+easy_0220,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,General
+hard_0032,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+medium_0663,Solve: 3x + 5 = 34,Medium,High School,9-12,Algebra
+hard_0289,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+hard_0581,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0590,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0241,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0261,Calculate 64 - 7,Easy,Elementary,K-8,General
+hard_0519,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0438,Find the derivative of sin(x),Medium,High School,9-12,General
+easy_0714,Calculate 66 - 44,Easy,Elementary,K-8,General
+medium_0773,What is x if 5(x + 19) = 45?,Hard,College,College+,Arithmetic
+ambiguous_0009,Calculate the volume of a sphere with radius 5,Medium,High School,9-12,Geometry
+ambiguous_0011,"What is the slope of the line through (1,2) and (3,8)?",Medium,High School,9-12,General
+hard_0133,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+medium_0145,Solve for x: 2x + 5 = 17,Medium,High School,9-12,General
+medium_0181,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0479,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+easy_0232,What is √16?,Easy,Elementary,K-8,General
+medium_0174,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+easy_0134,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0677,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+medium_0199,What is √25?,Medium,High School,9-12,General
+medium_0129,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+easy_0666,Calculate 84 - 43,Easy,Elementary,K-8,General
+hard_0208,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0163,Solve: x² = 16,Hard,College,College+,Algebra
+hard_0016,Find the Taylor series of e^x at x = 0,Hard,College,College+,General
+easy_0677,What is 94 + 91?,Easy,Elementary,K-8,Arithmetic
+medium_0563,What is x if 4(x + 4) = 46?,Medium,High School,9-12,Arithmetic
+hard_0467,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+easy_0376,Find 12 × 6,Easy,Elementary,K-8,General
+hard_0304,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0745,Find 8 × 8,Medium,High School,9-12,General
+easy_0529,Find 4 × 7,Easy,Elementary,K-8,General
+medium_0464,What is x if 4(x + 2) = 18?,Medium,High School,9-12,Arithmetic
+hard_0235,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0164,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0295,Find 7 × 11,Easy,Elementary,K-8,General
+easy_0459,Calculate 69 - 20,Easy,Elementary,K-8,General
+easy_0475,Find 8 × 6,Easy,Elementary,K-8,General
+medium_0164,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+hard_0577,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0368,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+medium_0655,Find x: 8x - 5 = 26,Medium,High School,9-12,General
+medium_0520,Find x: 7x - 7 = 37,Medium,High School,9-12,General
+medium_0602,What is x if 7(x + 13) = 14?,Medium,High School,9-12,Arithmetic
+hard_0404,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0134,What is the derivative of x²?,Medium,High School,9-12,Calculus
+easy_0200,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,General
+medium_0160,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+medium_0631,Find x: 6x - 15 = 36,Medium,High School,9-12,General
+hard_0044,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+hard_0065,Evaluate ∫(2x + 3)dx,Hard,College,College+,General
+easy_0191,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+easy_0270,Calculate 99 - 39,Easy,Elementary,K-8,General
+medium_0363,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0509,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+hard_0744,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,Calculus
+medium_0748,Find x: 2x - 16 = 38,Hard,College,College+,General
+hard_0646,Calculate ∫e^(2x) dx,Hard,College,College+,General
+medium_0293,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0058,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+medium_0574,Find x: 8x - 18 = 33,Medium,High School,9-12,General
+hard_0362,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0661,Find x: 2x - 16 = 37,Medium,High School,9-12,General
+easy_0406,Find 5 × 6,Easy,Elementary,K-8,General
+hard_0075,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+easy_0681,Calculate 21 - 20,Easy,Elementary,K-8,General
+hard_0361,Calculate ∫cos(3x) dx,Hard,College,College+,General
+easy_0729,Calculate 46 - 20,Medium,High School,9-12,General
+hard_0448,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+medium_0114,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+hard_0601,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+medium_0614,What is x if 4(x + 6) = 33?,Medium,High School,9-12,Arithmetic
+hard_0113,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+medium_0490,Find x: 7x - 4 = 41,Medium,High School,9-12,General
+medium_0414,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0226,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0421,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+medium_0644,What is x if 5(x + 17) = 29?,Medium,High School,9-12,Arithmetic
+easy_0367,Find 7 × 3,Easy,Elementary,K-8,General
+medium_0003,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+medium_0074,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+easy_0177,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+easy_0111,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+easy_0786,Calculate 45 - 31,Medium,High School,9-12,General
+easy_0217,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0316,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0584,What is x if 8(x + 20) = 49?,Medium,High School,9-12,Arithmetic
+hard_0653,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+medium_0165,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+easy_0060,How many minutes in 2.5 hours?,Easy,Elementary,K-8,General
+easy_0267,Calculate 13 - 40,Easy,Elementary,K-8,General
+easy_0104,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0419,Find the second derivative of x³·ln(x),Hard,College,College+,Calculus
+medium_0308,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0694,Find 8 × 9,Easy,Elementary,K-8,General
+hard_0359,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0456,Solve: 8x + 8 = 47,Medium,High School,9-12,Algebra
+easy_0638,What is 56 + 65?,Easy,Elementary,K-8,Arithmetic
+hard_0473,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+easy_0351,Calculate 24 - 14,Easy,Elementary,K-8,General
+easy_0502,Find 5 × 11,Easy,Elementary,K-8,General
+medium_0376,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0581,What is 36 + 97?,Easy,Elementary,K-8,Arithmetic
+hard_0047,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0643,Find x: 5x - 17 = 29,Medium,High School,9-12,General
+easy_0290,What is 58 + 20?,Easy,Elementary,K-8,Arithmetic
+easy_0556,Find 6 × 2,Easy,Elementary,K-8,General
+easy_0653,What is 34 + 63?,Easy,Elementary,K-8,Arithmetic
+medium_0326,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0718,Find 4 × 9,Easy,Elementary,K-8,General
+hard_0792,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,General
+easy_0424,Find 5 × 3,Easy,Elementary,K-8,General
+easy_0210,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+medium_0253,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0347,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+medium_0476,What is x if 6(x + 4) = 38?,Medium,High School,9-12,Arithmetic
+easy_0032,Calculate 8 × 9,Easy,Elementary,K-8,General
+easy_0235,What is 7² - 3²?,Easy,Elementary,K-8,General
+easy_0561,Calculate 15 - 5,Easy,Elementary,K-8,General
+easy_0323,What is 97 + 51?,Easy,Elementary,K-8,Arithmetic
+easy_0306,Calculate 91 - 28,Easy,Elementary,K-8,General
+easy_0559,Find 8 × 6,Easy,Elementary,K-8,General
+easy_0241,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0575,What is x if 8(x + 18) = 33?,Medium,High School,9-12,Arithmetic
+medium_0104,What is log₂(8)?,Medium,High School,9-12,Logarithms
+medium_0783,Solve: 6x + 5 = 13,Hard,College,College+,Algebra
+easy_0654,Calculate 34 - 31,Easy,Elementary,K-8,General
+medium_0291,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0567,Calculate 80 - 32,Easy,Elementary,K-8,General
+easy_0587,What is 89 + 29?,Easy,Elementary,K-8,Arithmetic
+easy_0395,What is 18 + 78?,Easy,Elementary,K-8,Arithmetic
+easy_0411,Calculate 66 - 38,Easy,Elementary,K-8,General
+easy_0658,Find 11 × 11,Easy,Elementary,K-8,General
+easy_0430,Find 12 × 9,Easy,Elementary,K-8,General
+hard_0586,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0509,What is x if 5(x + 20) = 43?,Medium,High School,9-12,Arithmetic
+hard_0365,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0754,Find x: 6x - 2 = 32,Hard,College,College+,General
+hard_0585,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0494,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+easy_0640,Find 3 × 12,Easy,Elementary,K-8,General
+medium_0727,Find x: 3x - 6 = 48,Hard,College,College+,General
+medium_0550,Find x: 6x - 18 = 31,Medium,High School,9-12,General
+medium_0770,What is x if 6(x + 17) = 34?,Hard,College,College+,Arithmetic
+medium_0267,What is 8²?,Medium,High School,9-12,General
+easy_0212,What is √16?,Easy,Elementary,K-8,General
+easy_0095,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0222,What is ∫x dx?,Hard,College,College+,General
+medium_0157,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+easy_0683,What is 38 + 35?,Easy,Elementary,K-8,Arithmetic
+ambiguous_0004,Calculate 2³ + 3²,Medium,High School,9-12,Arithmetic
+hard_0399,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0418,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0137,What is ∫x dx?,Hard,College,College+,General
+medium_0608,What is x if 7(x + 17) = 23?,Medium,High School,9-12,General
+easy_0091,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+hard_0310,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0470,Find the second derivative of ln(x²),Hard,College,College+,General
+easy_0009,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0238,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0270,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0172,What is ∫x dx?,Hard,College,College+,General
+medium_0662,What is x if 2(x + 16) = 37?,Medium,High School,9-12,Arithmetic
+easy_0794,What is 93 + 15?,Medium,High School,9-12,Arithmetic
+medium_0141,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+easy_0075,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+medium_0684,Solve: 7x + 14 = 28,Medium,High School,9-12,Algebra
+easy_0421,Find 2 × 3,Easy,Elementary,K-8,General
+hard_0690,Find the derivative of f(x) = tan(x/2),Medium,High School,9-12,Calculus
+medium_0586,Find x: 7x - 18 = 11,Medium,High School,9-12,General
+medium_0258,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0322,What is ∫x dx?,Hard,College,College+,General
+hard_0084,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0643,Calculate ∫ln(x²) dx,Hard,College,College+,General
+hard_0186,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0776,What is x if 8(x + 2) = 38?,Hard,College,College+,General
+easy_0294,Calculate 90 - 44,Easy,Elementary,K-8,General
+hard_0682,Calculate ∫ln(x²) dx,Medium,High School,9-12,Algebra
+medium_0789,Solve: 7x + 3 = 42,Hard,College,College+,Algebra
+easy_0636,Calculate 78 - 48,Easy,Elementary,K-8,General
+medium_0273,Find 30% of 150,Medium,High School,9-12,Percentages
+hard_0190,Calculate the area under y = x from 0 to 2,Hard,College,College+,General
+medium_0701,What is x if 5(x + 19) = 35?,Medium,High School,9-12,Arithmetic
+medium_0191,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0292,What is ∫x dx?,Hard,College,College+,General
+easy_0697,Find 4 × 12,Easy,Elementary,K-8,General
+easy_0390,Calculate 49 - 20,Easy,Elementary,K-8,General
+easy_0316,Find 4 × 10,Easy,Elementary,K-8,General
+hard_0612,Find the derivative of f(x) = x²·e^x,Hard,College,College+,General
+hard_0254,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0189,What is √25?,Medium,High School,9-12,General
+hard_0037,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+easy_0052,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0579,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+medium_0109,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+easy_0190,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+hard_0271,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0414,Calculate 41 - 19,Easy,Elementary,K-8,General
+medium_0793,Find x: 7x - 6 = 12,Hard,College,College+,General
+hard_0462,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+hard_0008,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+easy_0767,What is 26 + 89?,Medium,High School,9-12,Arithmetic
+hard_0465,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+easy_0359,What is 77 + 42?,Easy,Elementary,K-8,General
+hard_0432,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+medium_0276,Solve: 3x = 21,Medium,High School,9-12,General
+easy_0443,What is 62 + 69?,Easy,Elementary,K-8,Arithmetic
+easy_0620,What is 84 + 43?,Easy,Elementary,K-8,General
+hard_0348,Find the derivative of f(x) = e^(2x),Hard,College,College+,Calculus
+hard_0500,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+medium_0126,Find the area of a circle with radius 7,Medium,High School,9-12,Geometry
+easy_0762,Calculate 13 - 29,Medium,High School,9-12,General
+easy_0487,Find 7 × 2,Easy,Elementary,K-8,General
+hard_0197,What is ∫x dx?,Hard,College,College+,General
+medium_0218,Find 30% of 150,Medium,High School,9-12,Percentages
+easy_0178,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0048,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+hard_0472,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+easy_0065,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+medium_0654,Solve: 8x + 5 = 26,Medium,High School,9-12,Algebra
+easy_0645,Calculate 25 - 24,Easy,Elementary,K-8,General
+hard_0157,What is ∫x dx?,Hard,College,College+,General
+medium_0645,Solve: 2x + 8 = 35,Medium,High School,9-12,Algebra
+medium_0463,Find x: 4x - 2 = 18,Medium,High School,9-12,General
+easy_0479,What is 94 + 72?,Easy,Elementary,K-8,Arithmetic
+easy_0768,Calculate 26 - 44,Medium,High School,9-12,General
+medium_0796,Find x: 3x - 15 = 38,Hard,College,College+,General
+easy_0680,What is 21 + 40?,Easy,Elementary,K-8,Arithmetic
+medium_0737,What is x if 8(x + 19) = 47?,Hard,College,College+,General
+medium_0590,What is x if 6(x + 9) = 11?,Medium,High School,9-12,Arithmetic
+easy_0128,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0349,What is the integral of 2x?,Medium,High School,9-12,General
+easy_0612,Calculate 45 - 27,Easy,Elementary,K-8,General
+easy_0272,What is 67 + 85?,Easy,Elementary,K-8,Arithmetic
+medium_0649,Find x: 6x - 2 = 10,Medium,High School,9-12,General
+medium_0559,Find x: 4x - 20 = 29,Medium,High School,9-12,General
+medium_0054,Find the area of a circle with radius 7,Easy,Elementary,K-8,Geometry
+easy_0077,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+hard_0782,Find the second derivative of sin(x²),Medium,High School,9-12,Calculus
+medium_0427,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+easy_0230,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+hard_0499,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0295,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+hard_0595,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0287,What is ∫x dx?,Hard,College,College+,General
+easy_0637,Find 12 × 5,Easy,Elementary,K-8,General
+hard_0373,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+easy_0557,What is 21 + 91?,Easy,Elementary,K-8,Arithmetic
+easy_0146,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+hard_0344,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+hard_0363,Find the derivative of f(x) = ln(x²),Hard,College,College+,Calculus
+medium_0585,Solve: 7x + 18 = 11,Medium,High School,9-12,Algebra
+medium_0554,What is x if 7(x + 4) = 36?,Medium,High School,9-12,Arithmetic
+easy_0795,Calculate 93 - 7,Medium,High School,9-12,General
+easy_0720,Calculate 67 - 21,Easy,Elementary,K-8,General
+easy_0120,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+hard_0023,Prove that there are infinitely many prime numbers,Hard,College,College+,General
+medium_0599,What is x if 3(x + 5) = 46?,Medium,High School,9-12,Arithmetic
+medium_0566,What is x if 6(x + 7) = 19?,Medium,High School,9-12,General
+easy_0467,What is 31 + 62?,Easy,Elementary,K-8,Arithmetic
+easy_0026,What is 2³?,Easy,Elementary,K-8,General
+medium_0527,What is x if 4(x + 15) = 35?,Medium,High School,9-12,Arithmetic
+hard_0476,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0430,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0461,What is x if 4(x + 1) = 21?,Medium,High School,9-12,Arithmetic
+hard_0535,Calculate ∫x³·ln(x) dx,Hard,College,College+,Logarithms
+medium_0243,Find 30% of 150,Medium,High School,9-12,Percentages
+medium_0354,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0025,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+easy_0047,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+medium_0070,"Solve the system: x + y = 8, 2x - y = 1",Easy,Elementary,K-8,Algebra
+medium_0633,Solve: 4x + 7 = 42,Medium,High School,9-12,Algebra
+medium_0568,Find x: 7x - 16 = 24,Medium,High School,9-12,General
+easy_0187,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0710,Find the second derivative of x²·e^x,Medium,High School,9-12,Calculus
+hard_0099,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,Algebra
+medium_0050,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+easy_0484,Find 2 × 11,Easy,Elementary,K-8,General
+hard_0796,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+easy_0099,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+hard_0716,Find the second derivative of e^(2x),Medium,High School,9-12,Calculus
+easy_0007,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+easy_0793,Find 12 × 3,Medium,High School,9-12,General
+medium_0390,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0154,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+hard_0624,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0418,Calculate ∫x³·ln(x) dx,Hard,College,College+,General
+hard_0576,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+hard_0434,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0532,Find 7 × 6,Easy,Elementary,K-8,General
+medium_0650,What is x if 6(x + 2) = 10?,Medium,High School,9-12,General
+medium_0264,What is √25?,Medium,High School,9-12,General
+medium_0497,What is x if 2(x + 11) = 48?,Medium,High School,9-12,Arithmetic
+hard_0150,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0377,Solve: x³ - 8 = 0,Medium,High School,9-12,Algebra
+hard_0382,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+hard_0551,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+hard_0654,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0239,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+ambiguous_0018,What is the area of a circle with diameter 10?,Medium,High School,9-12,Geometry
+medium_0060,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+hard_0095,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0736,Calculate ∫tan(x/2) dx,Medium,High School,9-12,Trigonometry
+medium_0325,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0500,What is 25 + 82?,Easy,Elementary,K-8,General
+easy_0552,Calculate 36 - 48,Easy,Elementary,K-8,General
+hard_0329,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+medium_0400,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0266,What is 13 + 81?,Easy,Elementary,K-8,Arithmetic
+hard_0151,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0719,Find the second derivative of sin(x²),Medium,High School,9-12,Calculus
+medium_0753,Solve: 6x + 2 = 32,Hard,College,College+,Algebra
+medium_0710,What is x if 3(x + 11) = 20?,Medium,High School,9-12,Arithmetic
+medium_0523,Find x: 5x - 8 = 36,Medium,High School,9-12,General
+medium_0426,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+easy_0382,Find 4 × 10,Easy,Elementary,K-8,General
+easy_0147,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,General
+hard_0791,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+hard_0266,Find the derivative of x³,Hard,College,College+,General
+easy_0727,Find 9 × 3,Medium,High School,9-12,General
+medium_0365,Prove that √2 is irrational,Medium,High School,9-12,Proof
+easy_0661,Find 10 × 2,Easy,Elementary,K-8,General
+easy_0731,What is 50 + 79?,Medium,High School,9-12,Arithmetic
+hard_0108,Find the Fourier transform of f(x) = e^(-x²),Hard,College,College+,General
+easy_0447,Calculate 93 - 46,Easy,Elementary,K-8,General
+hard_0561,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0745,Calculate ∫x²·e^x dx,Medium,High School,9-12,Algebra
+medium_0557,What is x if 4(x + 14) = 13?,Medium,High School,9-12,Arithmetic
+medium_0423,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0679,Calculate ∫e^(2x) dx,Hard,College,College+,General
+easy_0596,What is 44 + 30?,Easy,Elementary,K-8,General
+easy_0151,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0630,Solve: 6x + 15 = 36,Medium,High School,9-12,Algebra
+easy_0226,Convert 5/8 to a percentage,Easy,Elementary,K-8,Percentages
+easy_0608,What is 61 + 52?,Easy,Elementary,K-8,Arithmetic
+easy_0758,What is 38 + 44?,Medium,High School,9-12,Arithmetic
+easy_0201,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0051,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+medium_0340,Prove that √2 is irrational,Medium,High School,9-12,Proof
+medium_0203,Find 30% of 150,Medium,High School,9-12,General
+easy_0027,Find the area of a square with side 6,Easy,Elementary,K-8,Geometry
+hard_0693,Find the derivative of f(x) = x³·ln(x),Medium,High School,9-12,Calculus
+hard_0210,Calculate the area under y = x from 0 to 2,Hard,College,College+,General
+hard_0080,Solve the PDE: ∂²u/∂x² + ∂²u/∂y² = 0,Hard,College,College+,Algebra
+hard_0616,Calculate ∫e^(2x) dx,Hard,College,College+,General
+hard_0349,Calculate ∫e^(2x) dx,Hard,College,College+,General
+medium_0089,What is the derivative of x²?,Medium,High School,9-12,Calculus
+medium_0175,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+hard_0422,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+easy_0024,What is 25% of 80?,Easy,Elementary,K-8,Percentages
+hard_0443,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+hard_0439,Calculate ∫tan(x/2) dx,Hard,College,College+,Trigonometry
+hard_0279,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0051,What is 15 + 27?,Easy,Elementary,K-8,Arithmetic
+medium_0237,What is 8²?,Medium,High School,9-12,General
+easy_0015,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0673,Calculate ∫cos(3x) dx,Hard,College,College+,Trigonometry
+hard_0702,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,Calculus
+easy_0482,What is 47 + 37?,Easy,Elementary,K-8,Arithmetic
+easy_0741,Calculate 52 - 39,Medium,High School,9-12,General
+medium_0383,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0228,Solve: x² = 16,Hard,College,College+,Algebra
+medium_0468,Solve: 2x + 3 = 40,Medium,High School,9-12,Algebra
+medium_0462,Solve: 4x + 2 = 18,Medium,High School,9-12,Algebra
+hard_0119,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0211,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+hard_0617,Find the second derivative of e^(2x),Hard,College,College+,Calculus
+easy_0593,What is 52 + 62?,Easy,Elementary,K-8,Arithmetic
+easy_0665,What is 84 + 87?,Easy,Elementary,K-8,Arithmetic
+easy_0615,Calculate 61 - 48,Easy,Elementary,K-8,General
+medium_0573,Solve: 8x + 18 = 33,Medium,High School,9-12,Algebra
+easy_0700,Find 3 × 8,Easy,Elementary,K-8,General
+easy_0180,"Calculate the mean of: 12, 15, 18, 21, 24",Easy,Elementary,K-8,Statistics
+hard_0661,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+medium_0752,What is x if 7(x + 10) = 27?,Hard,College,College+,Arithmetic
+easy_0655,Find 12 × 8,Easy,Elementary,K-8,General
+hard_0496,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+medium_0774,Solve: 8x + 2 = 38,Hard,College,College+,Algebra
+hard_0726,Find the derivative of f(x) = tan(x/2),Medium,High School,9-12,Calculus
+easy_0350,What is 24 + 29?,Easy,Elementary,K-8,Arithmetic
+medium_0687,Solve: 2x + 13 = 11,Medium,High School,9-12,Algebra
+hard_0241,Find the derivative of x³,Hard,College,College+,Calculus
+easy_0468,Calculate 31 - 31,Easy,Elementary,K-8,General
+easy_0374,What is 74 + 23?,Easy,Elementary,K-8,Arithmetic
+easy_0507,Calculate 63 - 47,Easy,Elementary,K-8,General
+easy_0672,Calculate 37 - 37,Easy,Elementary,K-8,General
+medium_0528,Solve: 5x + 4 = 30,Medium,High School,9-12,Algebra
+medium_0225,Calculate 12 × 15,Medium,High School,9-12,General
+easy_0370,Find 4 × 9,Easy,Elementary,K-8,General
+hard_0263,Solve: x² = 16,Hard,College,College+,General
+medium_0028,Solve for x: 2x + 5 = 17,Easy,Elementary,K-8,Algebra
+hard_0259,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0733,Find 3 × 4,Medium,High School,9-12,General
+easy_0103,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+hard_0247,What is ∫x dx?,Hard,College,College+,General
+medium_0525,Solve: 4x + 15 = 35,Medium,High School,9-12,Algebra
+hard_0094,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+hard_0011,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0555,Calculate 74 - 36,Easy,Elementary,K-8,General
+easy_0737,What is 37 + 18?,Medium,High School,9-12,Arithmetic
+easy_0464,What is 79 + 11?,Easy,Elementary,K-8,Arithmetic
+hard_0776,Find the second derivative of x³·ln(x),Medium,High School,9-12,General
+easy_0371,What is 10 + 43?,Easy,Elementary,K-8,Arithmetic
+hard_0251,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0299,Find the slope of y = 2x + 3,Hard,College,College+,Arithmetic
+easy_0583,Find 5 × 12,Easy,Elementary,K-8,General
+hard_0518,Find the second derivative of sin(x²),Hard,College,College+,Calculus
+easy_0224,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+medium_0406,Find the limit: lim(x→2) (x²-4)/(x-2),Medium,High School,9-12,Calculus
+hard_0131,Prove that there are infinitely many prime numbers,Hard,College,College+,General
+easy_0682,Find 12 × 6,Easy,Elementary,K-8,General
+hard_0290,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0372,Solve: x³ - 8 = 0,Medium,High School,9-12,General
+medium_0448,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0031,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+hard_0201,Find the derivative of x³,Hard,College,College+,Calculus
+medium_0393,Find the derivative of sin(x),Medium,High School,9-12,General
+easy_0778,Find 4 × 2,Medium,High School,9-12,General
+easy_0202,What is √16?,Easy,Elementary,K-8,General
+hard_0515,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0787,Find x: 5x - 4 = 31,Hard,College,College+,General
+easy_0161,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+hard_0021,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+ambiguous_0017,Solve: 3(x + 2) = 21,Medium,High School,9-12,General
+hard_0525,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+medium_0207,What is 8²?,Medium,High School,9-12,General
+easy_0174,Calculate 15% of 240,Easy,Elementary,K-8,Percentages
+hard_0272,What is ∫x dx?,Hard,College,College+,General
+hard_0250,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0448,Find 3 × 2,Easy,Elementary,K-8,General
+hard_0743,Find the second derivative of ln(x²),Medium,High School,9-12,General
+easy_0158,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+hard_0552,Find the derivative of f(x) = sin(x²),Hard,College,College+,Calculus
+hard_0597,Find the derivative of f(x) = tan(x/2),Hard,College,College+,Calculus
+hard_0015,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,General
+medium_0482,What is x if 2(x + 17) = 29?,Medium,High School,9-12,Arithmetic
+medium_0759,Solve: 5x + 15 = 12,Hard,College,College+,Algebra
+easy_0172,What is √16?,Easy,Elementary,K-8,General
+hard_0059,Prove that there are infinitely many prime numbers,Hard,College,College+,Proof
+hard_0152,What is ∫x dx?,Hard,College,College+,General
+medium_0211,Solve: 3x = 21,Medium,High School,9-12,Algebra
+hard_0275,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0531,Solve: 5x + 11 = 26,Medium,High School,9-12,Algebra
+hard_0767,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+hard_0200,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0726,Calculate 40 - 22,Medium,High School,9-12,General
+easy_0271,Find 8 × 5,Easy,Elementary,K-8,General
+medium_0038,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+medium_0031,Calculate sin(30°),Easy,Elementary,K-8,Trigonometry
+medium_0112,Calculate sin(30°),Medium,High School,9-12,Trigonometry
+hard_0092,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0306,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0062,Calculate 8 × 9,Easy,Elementary,K-8,General
+hard_0074,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+easy_0133,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+medium_0127,Solve for x: 2x + 5 = 17,Medium,High School,9-12,Algebra
+easy_0792,Calculate 54 - 19,Medium,High School,9-12,General
+easy_0671,What is 37 + 75?,Easy,Elementary,K-8,Arithmetic
+easy_0564,Calculate 91 - 21,Easy,Elementary,K-8,General
+hard_0341,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+hard_0413,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0788,What is x if 5(x + 4) = 31?,Hard,College,College+,Arithmetic
+easy_0754,Find 8 × 10,Medium,High School,9-12,General
+medium_0732,Solve: 8x + 16 = 39,Hard,College,College+,Algebra
+hard_0321,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0458,Find the second derivative of x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+easy_0550,Find 5 × 7,Easy,Elementary,K-8,General
+hard_0353,Find the second derivative of tan(x/2),Hard,College,College+,Calculus
+easy_0326,What is 14 + 50?,Easy,Elementary,K-8,Arithmetic
+medium_0672,Solve: 5x + 2 = 37,Medium,High School,9-12,Algebra
+easy_0107,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,Geometry
+hard_0698,Find the second derivative of x³·ln(x),Medium,High School,9-12,Calculus
+medium_0152,What is the derivative of x²?,Medium,High School,9-12,Calculus
+medium_0146,"Find the slope between (2, 3) and (6, 11)",Medium,High School,9-12,General
+medium_0294,What is √25?,Medium,High School,9-12,General
+easy_0108,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+easy_0757,Find 5 × 9,Medium,High School,9-12,General
+easy_0539,What is 95 + 80?,Easy,Elementary,K-8,Arithmetic
+easy_0438,Calculate 62 - 17,Easy,Elementary,K-8,General
+easy_0770,What is 60 + 85?,Medium,High School,9-12,Arithmetic
+easy_0623,What is 86 + 65?,Easy,Elementary,K-8,Arithmetic
+medium_0322,What is 8²?,Medium,High School,9-12,General
+hard_0215,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0443,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0085,"Find the eigenvalues of [[3, 1], [0, 2]]",Hard,College,College+,Linear Algebra
+hard_0096,Calculate the limit: lim(x→0) sin(x)/x,Hard,College,College+,Calculus
+medium_0506,What is x if 6(x + 18) = 30?,Medium,High School,9-12,Arithmetic
+hard_0753,Find the derivative of f(x) = x²·e^x,Medium,High School,9-12,General
+easy_0597,Calculate 44 - 15,Easy,Elementary,K-8,General
+hard_0720,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Medium,High School,9-12,General
+easy_0755,What is 79 + 87?,Medium,High School,9-12,Arithmetic
+easy_0485,What is 79 + 17?,Easy,Elementary,K-8,General
+hard_0584,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0683,Find the second derivative of ln(x²),Medium,High School,9-12,Calculus
+easy_0278,What is 45 + 29?,Easy,Elementary,K-8,Arithmetic
+medium_0501,Solve: 4x + 20 = 50,Medium,High School,9-12,Algebra
+easy_0648,Calculate 95 - 31,Easy,Elementary,K-8,General
+hard_0714,Find the derivative of f(x) = e^(2x),Medium,High School,9-12,Calculus
+easy_0595,Find 12 × 5,Easy,Elementary,K-8,General
+hard_0162,What is ∫x dx?,Hard,College,College+,General
+easy_0554,What is 74 + 72?,Easy,Elementary,K-8,Arithmetic
+hard_0546,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,General
+medium_0466,Find x: 7x - 14 = 43,Medium,High School,9-12,General
+easy_0566,What is 80 + 64?,Easy,Elementary,K-8,Arithmetic
+medium_0029,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+hard_0618,Find the derivative of f(x) = cos(3x),Hard,College,College+,Calculus
+easy_0568,Find 10 × 2,Easy,Elementary,K-8,General
+medium_0047,"Find the slope between (2, 3) and (6, 11)",Easy,Elementary,K-8,General
+easy_0540,Calculate 95 - 40,Easy,Elementary,K-8,General
+hard_0621,Find the derivative of f(x) = x³·ln(x),Hard,College,College+,Calculus
+hard_0240,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+medium_0549,Solve: 6x + 18 = 31,Medium,High School,9-12,Algebra
+medium_0480,Solve: 2x + 17 = 29,Medium,High School,9-12,General
+hard_0147,What is ∫x dx?,Hard,College,College+,General
+easy_0626,What is 65 + 87?,Easy,Elementary,K-8,Arithmetic
+medium_0185,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0110,Evaluate ∫(2x + 3)dx,Hard,College,College+,Arithmetic
+medium_0132,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+hard_0533,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0766,Find x: 2x - 3 = 49,Hard,College,College+,General
+easy_0360,Calculate 77 - 21,Easy,Elementary,K-8,General
+easy_0563,What is 91 + 43?,Easy,Elementary,K-8,Arithmetic
+hard_0010,Find the derivative of f(x) = x³ + 2x² - 5x + 1,Hard,College,College+,Calculus
+medium_0600,Solve: 7x + 13 = 14,Medium,High School,9-12,Algebra
+easy_0622,Find 2 × 3,Easy,Elementary,K-8,General
+medium_0124,"Solve the system: x + y = 8, 2x - y = 1",Medium,High School,9-12,Algebra
+medium_0348,Find the derivative of sin(x),Medium,High School,9-12,Calculus
+hard_0674,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+easy_0121,Solve: 2x = 14,Easy,Elementary,K-8,Algebra
+medium_0786,Solve: 5x + 4 = 31,Hard,College,College+,Algebra
+medium_0256,Solve: 3x = 21,Medium,High School,9-12,Algebra
+easy_0254,What is 41 + 38?,Easy,Elementary,K-8,General
+medium_0330,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0454,Calculate ∫sin(x²) dx,Hard,College,College+,Algebra
+medium_0168,"Find the volume of a cylinder: radius 4, height 10",Medium,High School,9-12,Geometry
+medium_0439,What is the integral of 2x?,Medium,High School,9-12,Calculus
+medium_0656,What is x if 8(x + 5) = 26?,Medium,High School,9-12,Arithmetic
+medium_0642,Solve: 5x + 17 = 29,Medium,High School,9-12,General
+medium_0621,Solve: 3x + 6 = 49,Medium,High School,9-12,Algebra
+ambiguous_0008,Find the area under y = 2x from 0 to 3,Hard,College,College+,Geometry
+easy_0644,What is 25 + 48?,Easy,Elementary,K-8,Arithmetic
+hard_0012,Solve the differential equation: dy/dx = 3y,Hard,College,College+,Algebra
+hard_0407,Find the second derivative of ln(x²),Hard,College,College+,Calculus
+medium_0567,Solve: 7x + 16 = 24,Medium,High School,9-12,Algebra
+medium_0449,What is the integral of 2x?,Medium,High School,9-12,Calculus
+hard_0569,Find the second derivative of x²·e^x,Hard,College,College+,Calculus
+medium_0214,What is √25?,Medium,High School,9-12,General
+easy_0163,Find the area of a triangle with base 10 and height 6,Easy,Elementary,K-8,Geometry
+easy_0089,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+hard_0697,Calculate ∫x³·ln(x) dx,Medium,High School,9-12,Logarithms
+hard_0276,Find the derivative of x³,Hard,College,College+,Calculus
+hard_0451,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+medium_0015,"Find the volume of a cylinder: radius 4, height 10",Easy,Elementary,K-8,Geometry
+easy_0764,What is 96 + 61?,Medium,High School,9-12,Arithmetic
+easy_0361,Find 10 × 2,Easy,Elementary,K-8,General
+hard_0578,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+hard_0386,Find the second derivative of cos(3x),Hard,College,College+,Calculus
+medium_0493,Find x: 7x - 15 = 14,Medium,High School,9-12,General
+easy_0408,Calculate 61 - 47,Easy,Elementary,K-8,General
+hard_0483,Find the derivative of f(x) = x⁴ + 3x³ - 2x² + x - 5,Hard,College,College+,Calculus
+medium_0760,Find x: 5x - 15 = 12,Hard,College,College+,General
+medium_0147,Factor x² + 7x + 12,Medium,High School,9-12,Algebra
+medium_0784,Find x: 6x - 5 = 13,Hard,College,College+,General
+medium_0399,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0079,Round 3.67 to the nearest whole number,Easy,Elementary,K-8,General
+easy_0442,Find 7 × 8,Easy,Elementary,K-8,General
+medium_0676,Find x: 2x - 15 = 14,Medium,High School,9-12,General
+hard_0798,Find the derivative of f(x) = ln(x²),Medium,High School,9-12,General
+medium_0792,Solve: 7x + 6 = 12,Hard,College,College+,Algebra
+easy_0273,Calculate 67 - 42,Easy,Elementary,K-8,General
+easy_0035,Convert 3/4 to a decimal,Easy,Elementary,K-8,General
+hard_0305,Calculate the area under y = x from 0 to 2,Hard,College,College+,Geometry
+easy_0218,What is the volume of a cube with side 5?,Easy,Elementary,K-8,Geometry
+medium_0312,What is 8²?,Medium,High School,9-12,General
+medium_0023,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+medium_0364,What is the integral of 2x?,Medium,High School,9-12,Calculus
+easy_0247,Find the circumference of a circle with radius 4,Easy,Elementary,K-8,General
+easy_0698,What is 98 + 10?,Easy,Elementary,K-8,General
+medium_0247,What is 8²?,Medium,High School,9-12,General
+easy_0179,Solve: x + 15 = 23,Easy,Elementary,K-8,Algebra
+hard_0558,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+hard_0788,Find the second derivative of cos(3x),Medium,High School,9-12,General
+medium_0743,What is x if 6(x + 11) = 50?,Hard,College,College+,Arithmetic
+easy_0076,What is 2³?,Easy,Elementary,K-8,General
+easy_0579,Calculate 49 - 28,Easy,Elementary,K-8,General
+hard_0379,Calculate ∫x⁴ + 3x³ - 2x² + x - 5 dx,Hard,College,College+,Algebra
+hard_0648,Find the derivative of f(x) = sin(x²),Hard,College,College+,General
+medium_0260,Calculate 12 × 15,Medium,High School,9-12,General
+hard_0544,Calculate ∫x²·e^x dx,Hard,College,College+,Algebra
+hard_0639,Find the derivative of f(x) = x²·e^x,Hard,College,College+,Calculus
+medium_0035,What is the derivative of x²?,Easy,Elementary,K-8,Calculus
+medium_0068,What is log₂(8)?,Easy,Elementary,K-8,Logarithms
+hard_0604,Calculate ∫ln(x²) dx,Hard,College,College+,Algebra
+medium_0057,Factor x² + 7x + 12,Easy,Elementary,K-8,Algebra
+medium_0560,What is x if 4(x + 20) = 29?,Medium,High School,9-12,Arithmetic
+easy_0094,What is 25% of 80?,Easy,Elementary,K-8,Percentages

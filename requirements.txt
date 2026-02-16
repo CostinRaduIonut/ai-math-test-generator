@@ -1,0 +1,13 @@
+tensorflow
+numpy
+keras
+pickle
+sys
+uuid
+matplotlib
+pandas
+fastapi
+uvicorn
+python-multipart
+seaborn
+scikit-learn
